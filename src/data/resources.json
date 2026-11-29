@@ -132,7 +132,7 @@
     "verified_from": "https://www.vocal-ny.org/company/",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "NYS directory: drop-in Mon-Fri 10:30am-5:30pm; 24/7 vending machine at 2640 Pitkin Ave, Brooklyn; van in Coney Island/Brighton Beach Thursdays. NYC drug checking Wednesdays."
+    "notes": "NYS directory: drop-in Mon-Fri 10:30am-5:30pm; 24/7 vending machine at 2640 Pitkin Ave, Brooklyn (NYC Health Dept lists it as temporarily out of service as of 2026-11-29); van in Coney Island/Brighton Beach Thursdays. NYC drug checking Wednesdays."
   },
   {
     "name": "Alliance for Positive Change – Lower East Side Harm Reduction Center",
@@ -536,6 +536,33 @@
     "verified_on": "2026-10-07",
     "confidence": "high",
     "notes": "Kits are sold, not free. No dedicated NYC chapter page confirmed."
+  },
+  {
+    "name": "NYC Public Health Vending Machines",
+    "category": "naloxone-drug-checking",
+    "boroughs": [
+      "Brooklyn",
+      "Queens",
+      "Staten Island"
+    ],
+    "description": "Free 24/7 vending machines run by local organizations. They stock naloxone, fentanyl test strips, safer sex kits, hygiene and menstrual kits, and sharps containers, and some also have sterile syringes. Enter any NYC ZIP code on the keypad. No ID is needed.",
+    "url": "https://www.nyc.gov/site/doh/health/health-topics/alcohol-and-drug-use-services.page",
+    "phone": null,
+    "address": null,
+    "services": [
+      "naloxone",
+      "fentanyl test strips",
+      "vending machine",
+      "24/7",
+      "safer sex supplies",
+      "hygiene kits",
+      "sharps containers",
+      "syringes (some machines)"
+    ],
+    "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/alcohol-and-drug-use-services.page",
+    "verified_on": "2026-11-29",
+    "confidence": "high",
+    "notes": "Machines: ACQC, 1600 Central Ave and 91-30 Van Wyck Expwy (Queens); Partnerships for Community Wellness, 1100 Castleton Ave and 2134 Richmond Terrace (Staten Island); Services for the Underserved, 1676 Broadway at Decatur St (Brooklyn); VOCAL-NY, 2640 Pitkin Ave, Crystal St side entrance (Brooklyn), which the city lists as temporarily out of service. Questions: naloxone@health.nyc.gov."
   },
   {
     "name": "988 Suicide & Crisis Lifeline",
