@@ -30,7 +30,7 @@
       "Bronx"
     ],
     "description": "Mobile harm reduction and syringe service program in the Bronx.",
-    "url": "https://www.bronxmovil.org",
+    "url": "http://bronxmovil.org",
     "phone": "917-200-0358",
     "address": null,
     "services": [
@@ -97,7 +97,7 @@
       "Brooklyn"
     ],
     "description": "Brooklyn syringe service program with multiple sites in Bushwick and East New York, including 24/7 access at some locations.",
-    "url": "https://www.fsnny1.org",
+    "url": "http://fsnny1.org",
     "phone": "347-770-9911",
     "address": "1420 Bushwick Avenue, Brooklyn, NY",
     "services": [
@@ -1375,7 +1375,7 @@
       "Manhattan"
     ],
     "description": "Community-based defenders offering criminal and civil representation, including help before an arrest.",
-    "url": "https://www.ndsny.org",
+    "url": "https://neighborhooddefender.org",
     "phone": "212-876-5500",
     "address": "317 Lenox Avenue, 10th Floor, New York, NY 10027",
     "services": [

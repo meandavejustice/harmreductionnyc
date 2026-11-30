@@ -11,6 +11,10 @@ const resources: Resource[] = JSON.parse(
 
 // --- validation -----------------------------------------------------------
 
+// Sites whose HTTPS certificate is broken (browsers show a warning) but which load fine over
+// plain HTTP. Remove a host once its certificate is fixed.
+const HTTP_ONLY_HOSTS = new Set(["fsnny1.org", "bronxmovil.org"]);
+
 const errors: string[] = [];
 const seen = new Set<string>();
 for (const [i, r] of resources.entries()) {
@@ -23,7 +27,9 @@ for (const [i, r] of resources.entries()) {
     if (!BOROUGHS.includes(b)) errors.push(`${where}: unknown borough "${b}"`);
   }
   if (!r.boroughs?.length) errors.push(`${where}: no boroughs`);
-  if (!/^https:\/\//.test(r.url)) errors.push(`${where}: url must be https`);
+  if (!/^https:\/\//.test(r.url) && !HTTP_ONLY_HOSTS.has(/^http:\/\/([^/:]+)/.exec(r.url)?.[1] ?? "")) {
+    errors.push(`${where}: url must be https`);
+  }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(r.verified_on ?? "")) errors.push(`${where}: verified_on must be YYYY-MM-DD`);
 }
 if (errors.length) {
