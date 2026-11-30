@@ -1082,26 +1082,6 @@
     "notes": "Confirmed via NYC DOHMH hepatitis C page; NYS program page not fetched."
   },
   {
-    "name": "Mainchance Drop-In Center",
-    "category": "housing-shelter",
-    "boroughs": [
-      "Manhattan"
-    ],
-    "description": "City-contracted 24-hour drop-in center for adults experiencing street homelessness, with a place to rest, meals and connections to shelter.",
-    "url": "https://www.nyc.gov/site/dhs/outreach/street-outreach.page",
-    "phone": null,
-    "address": "120 East 32nd Street, New York, NY",
-    "services": [
-      "drop-in",
-      "24/7",
-      "shelter referral"
-    ],
-    "verified_from": "https://www.nyc.gov/assets/dhs/downloads/pdf/intake_drop_in_centers_flyer.pdf",
-    "verified_on": "2026-10-07",
-    "confidence": "medium",
-    "notes": "From DHS pocket-guide flyer (undated); phone/hours not listed. Confirm via 311 before printing."
-  },
-  {
     "name": "Olivieri Center Drop-In",
     "category": "housing-shelter",
     "boroughs": [
@@ -1187,18 +1167,18 @@
     "boroughs": [
       "Citywide"
     ],
-    "description": "Where to go to apply for city shelter: men (30th St, Manhattan), women (Franklin Shelter, Bronx; HELP Women's Center, Brooklyn), adult families (AFIC) and families with children (PATH, Bronx).",
-    "url": "https://www.nyc.gov/site/dhs/outreach/street-outreach.page",
+    "description": "Where to go to apply for city shelter, open 24/7 including holidays: men (8 East 3rd St, Manhattan), women (Franklin Shelter, Bronx; HELP Women's Center, Brooklyn), adult families (333 Bowery, Manhattan) and families with children or pregnant people (PATH, Bronx).",
+    "url": "https://access.nyc.gov/programs/homeless-intake-shelters-and-drop-in-centers-dics/",
     "phone": "311",
     "address": null,
     "services": [
       "shelter",
       "intake"
     ],
-    "verified_from": "https://www.nyc.gov/assets/dhs/downloads/pdf/intake_drop_in_centers_flyer.pdf",
-    "verified_on": "2026-10-07",
-    "confidence": "medium",
-    "notes": "Addresses: 400-430 E 30th St (men); 1122 Franklin Ave, Bronx & 116 Williams Ave, Brooklyn (women); 400-430 E 29th St (AFIC); 151 E 151st St, Bronx (PATH). Flyer undated."
+    "verified_from": "https://access.nyc.gov/programs/homeless-intake-shelters-and-drop-in-centers-dics/",
+    "verified_on": "2026-11-30",
+    "confidence": "high",
+    "notes": "Addresses: 8 East 3rd St, New York, NY 10003 (single men 18+); Franklin Shelter, 1122 Franklin Ave, Bronx, NY 10456, 929-281-2330, and HELP Women's Center, 114 Snediker Ave, Brooklyn, NY 11207 (single women 18+); 333 Bowery, New York, NY 10003 (adult families with no children under 21); PATH, 151 East 151st St, Bronx, NY 10451, 718-503-6400 (families with children under 21 or pregnant people). The old men's intake on East 30th St closed in 2026."
   },
   {
     "name": "Coalition for the Homeless",

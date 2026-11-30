@@ -13,7 +13,7 @@ Researched 2026-10-07. Main source: NYS DOH syringe program directory dated 2026
 ## Couldn't confirm on the org's own site (marked `medium`)
 - Bronx Móvil and Family Services Network of NY (sites failed TLS; both are in the state directory).
 - Bellevue Street Health Outreach (no program page; state directory only).
-- The 5 DHS drop-in centers and shelter intake (undated city flyer, no hours or phones).
+- The 4 remaining DHS drop-in centers (undated city flyer, no hours or phones). Shelter intake was re-verified on ACCESS NYC on 2026-11-30.
 - OASAS treatment finder, N-CAP naloxone co-pay, HepCAP (confirmed only via city pages).
 - NEXT Distro (New York coverage unclear). Covenant House NY (main site rate-limited).
 
@@ -22,5 +22,6 @@ Researched 2026-10-07. Main source: NYS DOH syringe program directory dated 2026
 - **Crown Heights and Riverside sexual health clinics**: "closed until further notice."
 - **Washington Heights CORNER Project / NYHRE**: merged into OnPoint NYC (2022).
 - **NYC Well**: now NYC 988; listed under that name.
+- **Mainchance Drop-In Center** (120 E 32nd St): DHS ended its contract and it closed on June 30, 2026 ([City Limits](https://citylimits.org/midtown-homeless-drop-in-center-closes-despite-protest-from-local-electeds/)). Removed 2026-11-30.
 - **NYC DOHMH Rapid Response** syringe team: "please call," may not serve the public.
 
