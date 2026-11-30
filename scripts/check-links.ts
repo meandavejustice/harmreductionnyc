@@ -36,6 +36,7 @@ const errorCode = (e: unknown): string => {
 const classifyStatus = (status: number): Verdict => {
   if (status < 400) return status < 300 ? "ok" : "warn"; // 3xx here = redirect without a usable Location
   if (BLOCKED_STATUSES.has(status)) return "warn";
+  if (status >= 520 && status <= 530) return "warn"; // Cloudflare edge errors; often bot filtering in front of a working origin
   return "fail";
 };
 
