@@ -1088,7 +1088,7 @@
       "Manhattan"
     ],
     "description": "City-contracted 24-hour drop-in center for adults experiencing street homelessness, with a place to rest, meals and connections to shelter.",
-    "url": "https://www.nyc.gov/site/dhs/outreach/street-outreach.page",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "phone": null,
     "address": "257 West 30th Street, New York, NY",
     "services": [
@@ -1096,10 +1096,10 @@
       "24/7",
       "shelter referral"
     ],
-    "verified_from": "https://www.nyc.gov/assets/dhs/downloads/pdf/intake_drop_in_centers_flyer.pdf",
-    "verified_on": "2026-10-07",
-    "confidence": "medium",
-    "notes": "From DHS pocket-guide flyer (undated); phone/hours not listed. Confirm via 311 before printing."
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "verified_on": "2026-12-01",
+    "confidence": "high",
+    "notes": "Between 7th and 8th Aves. Open 24/7 including holidays (NYC 311). Subway: A, C, E, 1, 2, 3 to 34 St-Penn Station. No phone listed; call 311."
   },
   {
     "name": "The Living Room Drop-In Center",
@@ -1108,7 +1108,7 @@
       "Bronx"
     ],
     "description": "City-contracted 24-hour drop-in center for adults experiencing street homelessness, with a place to rest, meals and connections to shelter.",
-    "url": "https://www.nyc.gov/site/dhs/outreach/street-outreach.page",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "phone": null,
     "address": "800 Barretto Street, Bronx, NY",
     "services": [
@@ -1116,10 +1116,10 @@
       "24/7",
       "shelter referral"
     ],
-    "verified_from": "https://www.nyc.gov/assets/dhs/downloads/pdf/intake_drop_in_centers_flyer.pdf",
-    "verified_on": "2026-10-07",
-    "confidence": "medium",
-    "notes": "From DHS pocket-guide flyer (undated); phone/hours not listed. Confirm via 311 before printing."
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "verified_on": "2026-12-01",
+    "confidence": "high",
+    "notes": "At Lafayette Ave. Open 24/7 including holidays (NYC 311). Subway: 6 to Hunts Point Av. No phone listed; call 311."
   },
   {
     "name": "The Gathering Place Drop-In Center",
@@ -1128,7 +1128,7 @@
       "Brooklyn"
     ],
     "description": "City-contracted 24-hour drop-in center for adults experiencing street homelessness, with a place to rest, meals and connections to shelter.",
-    "url": "https://www.nyc.gov/site/dhs/outreach/street-outreach.page",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "phone": null,
     "address": "2402 Atlantic Avenue, Brooklyn, NY",
     "services": [
@@ -1136,10 +1136,10 @@
       "24/7",
       "shelter referral"
     ],
-    "verified_from": "https://www.nyc.gov/assets/dhs/downloads/pdf/intake_drop_in_centers_flyer.pdf",
-    "verified_on": "2026-10-07",
-    "confidence": "medium",
-    "notes": "From DHS pocket-guide flyer (undated); phone/hours not listed. Confirm via 311 before printing."
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "verified_on": "2026-12-01",
+    "confidence": "high",
+    "notes": "Between Sackman St and Jardine Pl. Open 24/7 including holidays (NYC 311). Subway: A to Broadway Junction. No phone listed; call 311."
   },
   {
     "name": "Project Hospitality Drop-In Center",
@@ -1148,18 +1148,98 @@
       "Staten Island"
     ],
     "description": "City-contracted 24-hour drop-in center for adults experiencing street homelessness, with a place to rest, meals and connections to shelter.",
-    "url": "https://www.nyc.gov/site/dhs/outreach/street-outreach.page",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "phone": null,
-    "address": "25 Central Avenue, Staten Island, NY",
+    "address": "150 Richmond Terrace, Staten Island, NY",
     "services": [
       "drop-in",
       "24/7",
       "shelter referral"
     ],
-    "verified_from": "https://www.nyc.gov/assets/dhs/downloads/pdf/intake_drop_in_centers_flyer.pdf",
-    "verified_on": "2026-10-07",
-    "confidence": "medium",
-    "notes": "From DHS pocket-guide flyer (undated); phone/hours not listed. Confirm via 311 before printing."
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "verified_on": "2026-12-01",
+    "confidence": "high",
+    "notes": "Between Wall St and Schuyler St, a short walk from the St. George ferry terminal. Open 24/7 including holidays (NYC 311). 311 now lists this address instead of 25 Central Ave. No phone listed; call 311."
+  },
+  {
+    "name": "Paul's Place Drop-In Center",
+    "category": "housing-shelter",
+    "boroughs": [
+      "Manhattan"
+    ],
+    "description": "City-contracted 24-hour drop-in center for adults experiencing street homelessness, with a place to rest, meals and connections to shelter.",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "phone": null,
+    "address": "114 West 14th Street, New York, NY",
+    "services": [
+      "drop-in",
+      "24/7",
+      "shelter referral"
+    ],
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "verified_on": "2026-12-01",
+    "confidence": "high",
+    "notes": "Between 6th and 7th Aves. Open 24/7 including holidays (NYC 311). Subway: 1, 2, 3, F, L, M to 14 St/6 Av. No phone listed; call 311."
+  },
+  {
+    "name": "9th Avenue Drop-In Center",
+    "category": "housing-shelter",
+    "boroughs": [
+      "Manhattan"
+    ],
+    "description": "City-contracted 24-hour drop-in center for adults experiencing street homelessness, with a place to rest, meals and connections to shelter.",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "phone": null,
+    "address": "771 9th Avenue, New York, NY",
+    "services": [
+      "drop-in",
+      "24/7",
+      "shelter referral"
+    ],
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "verified_on": "2026-12-01",
+    "confidence": "high",
+    "notes": "Between W 51st and W 52nd Sts. Open 24/7 including holidays (NYC 311). Subway: C, E to 50 St. No phone listed; call 311."
+  },
+  {
+    "name": "Queens Drop-In Center (QDIC)",
+    "category": "housing-shelter",
+    "boroughs": [
+      "Queens"
+    ],
+    "description": "City-contracted 24-hour drop-in center for adults experiencing street homelessness, with a place to rest, meals and connections to shelter.",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "phone": null,
+    "address": "100-32 Atlantic Avenue, Queens, NY",
+    "services": [
+      "drop-in",
+      "24/7",
+      "shelter referral"
+    ],
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "verified_on": "2026-12-01",
+    "confidence": "high",
+    "notes": "At 102nd St. Open 24/7 including holidays (NYC 311). Subway: A to Rockaway Blvd or J to 104 St. No phone listed; call 311."
+  },
+  {
+    "name": "Union Hall Drop-In Center",
+    "category": "housing-shelter",
+    "boroughs": [
+      "Queens"
+    ],
+    "description": "City-contracted 24-hour drop-in center for adults experiencing street homelessness, with a place to rest, meals and connections to shelter.",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "phone": null,
+    "address": "92-32 Union Hall Street, Queens, NY",
+    "services": [
+      "drop-in",
+      "24/7",
+      "shelter referral"
+    ],
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "verified_on": "2026-12-01",
+    "confidence": "high",
+    "notes": "At Archer Ave. Open 24/7 including holidays (NYC 311). Subway: F to 179 St/Jamaica Center or E, J, Z to Jamaica Center-Parsons/Archer. No phone listed; call 311."
   },
   {
     "name": "NYC DHS Shelter Intake Centers",
