@@ -13,7 +13,6 @@ Researched 2026-10-07. Main source: NYS DOH syringe program directory dated 2026
 ## Couldn't confirm on the org's own site (marked `medium`)
 - Bronx Móvil and Family Services Network of NY (sites failed TLS; both are in the state directory).
 - Bellevue Street Health Outreach (no program page; state directory only).
-- The 4 remaining DHS drop-in centers (undated city flyer, no hours or phones). Shelter intake was re-verified on ACCESS NYC on 2026-11-30.
 - OASAS treatment finder, N-CAP naloxone co-pay, HepCAP (confirmed only via city pages).
 - NEXT Distro (New York coverage unclear). Covenant House NY (main site rate-limited).
 
