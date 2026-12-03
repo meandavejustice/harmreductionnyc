@@ -856,9 +856,9 @@
       "doxy-PEP"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Express testing clinic also on site. Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Fri 8:30am-3:30pm. Express testing clinic on the same floor: Mon & Wed-Fri 8:30am-3:30pm, Tue until 7pm. Rapid results currently unavailable (expect results in about 7 days). Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Central Harlem Sexual Health Clinic",
@@ -879,9 +879,9 @@
       "abortion pill"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Fri 8:30am-3:30pm. Reopened for full services. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Morrisania Sexual Health Clinic",
@@ -901,9 +901,9 @@
       "doxy-PEP"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Fri 8:30am-3:30pm. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Fort Greene Sexual Health Clinic",
@@ -914,7 +914,7 @@
     "description": "Free or low-cost walk-in sexual health care regardless of immigration status or insurance, including HIV/STI testing, PrEP, PEP and doxy-PEP.",
     "url": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
     "phone": "347-396-7959",
-    "address": "295 Flatbush Avenue Extension, Brooklyn, NY 11201",
+    "address": "295 Flatbush Avenue Extension, 2nd Floor, Brooklyn, NY 11201",
     "services": [
       "HIV testing",
       "STI testing",
@@ -924,9 +924,9 @@
       "abortion pill"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Express testing clinic also on site. Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Main clinic on the 2nd floor, Mon-Fri 8:30am-3:30pm. Express testing clinic on the 1st floor: Mon & Wed-Fri 8:30am-3:30pm, Tue until 7pm. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Jamaica Sexual Health Clinic",
@@ -947,9 +947,9 @@
       "abortion pill"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Fri 8:30am-3:30pm. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Corona Sexual Health Clinic",
@@ -969,9 +969,9 @@
       "doxy-PEP"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Wed & Fri 8:30am-3:30pm, Thu until 7:15pm. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC 24/7 PEP Hotline",
@@ -1525,9 +1525,9 @@
       "food"
     ],
     "verified_from": "https://www.aliforneycenter.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "Site says 24/7 drop-in but lists Mon-Fri 8am-8pm, Sat-Sun 10am-6pm; confirm."
+    "notes": "NYC DYCD (May 2026) lists the drop-in as open 24/7. The center's own site has also listed Mon-Fri 8am-8pm, Sat-Sun 10am-6pm; call to confirm."
   },
   {
     "name": "Covenant House New York",
@@ -1568,9 +1568,9 @@
       "HIV"
     ],
     "verified_from": "https://www.safehorizon.org/programs/streetwork-project/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "Drop-ins: 209 W 125th St, 2nd Fl (Harlem) and 33 Essex St (LES) per NYS directory. Ages 16-25."
+    "notes": "Drop-ins: 209 W 125th St, 2nd Fl (Harlem) and 33 Essex St (LES) per NYS directory. NYC DYCD lists Streetwork Harlem at 209 W 125th St, 10am-6pm, closed Wednesdays, 212-695-2220. Ages 16-25."
   },
   {
     "name": "The Door",
@@ -1592,9 +1592,9 @@
       "housing"
     ],
     "verified_from": "https://door.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "Also runs a Runaway & Homeless Youth drop-in in the Bronx."
+    "notes": "Manhattan drop-in (555 Broome St): Mon-Fri 9am-6pm, Sat 10am-6pm, closed Sun, 646-690-8986. Bronx drop-in: 2999 Third Ave, Bronx, NY 10455, open 24/7, 646-230-1037. Hours and phones from NYC DYCD via ACCESS NYC."
   },
   {
     "name": "Hetrick-Martin Institute",
@@ -1679,6 +1679,86 @@
     "verified_on": "2026-10-07",
     "confidence": "high",
     "notes": null
+  },
+  {
+    "name": "SCO Family of Services Youth Drop-In Center",
+    "category": "community-specific",
+    "boroughs": [
+      "Brooklyn"
+    ],
+    "description": "Runaway and homeless youth drop-in center funded by NYC DYCD: a safe space for young people ages 14 to 24, with no appointment needed. Staff connect youth to food, shelter, counseling and other services.",
+    "url": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
+    "phone": "718-685-3850",
+    "address": "774 Rockaway Avenue, Brooklyn, NY",
+    "services": [
+      "youth",
+      "drop-in",
+      "shelter referral"
+    ],
+    "verified_from": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
+    "verified_on": "2026-12-02",
+    "confidence": "high",
+    "notes": "Open 24/7 (NYC DYCD). Ages 14-24. Also DYCD Community Connect: 800-246-4646, Mon-Fri 9am-5pm."
+  },
+  {
+    "name": "Rising Ground Youth Drop-In Center (Jamaica)",
+    "category": "community-specific",
+    "boroughs": [
+      "Queens"
+    ],
+    "description": "Runaway and homeless youth drop-in center funded by NYC DYCD: a safe space for young people ages 14 to 24, with no appointment needed. Staff connect youth to food, shelter, counseling and other services.",
+    "url": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
+    "phone": "718-526-2400 ext. 2080",
+    "address": "165-13 Jamaica Avenue, Floor 2, Jamaica, NY 11432",
+    "services": [
+      "youth",
+      "drop-in",
+      "shelter referral"
+    ],
+    "verified_from": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
+    "verified_on": "2026-12-02",
+    "confidence": "high",
+    "notes": "Open 24/7 (NYC DYCD). Ages 14-24."
+  },
+  {
+    "name": "Rising Ground Youth Drop-In Center (Far Rockaway)",
+    "category": "community-specific",
+    "boroughs": [
+      "Queens"
+    ],
+    "description": "Runaway and homeless youth drop-in center funded by NYC DYCD: a safe space for young people ages 14 to 24, with no appointment needed. Staff connect youth to food, shelter, counseling and other services.",
+    "url": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
+    "phone": "646-518-1202",
+    "address": "1600 Central Avenue, Far Rockaway, NY 11691",
+    "services": [
+      "youth",
+      "drop-in",
+      "shelter referral"
+    ],
+    "verified_from": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
+    "verified_on": "2026-12-02",
+    "confidence": "high",
+    "notes": "Mon-Thu 12pm-8pm, Fri 11am-7pm, Sat 12pm-8pm, closed Sun (NYC DYCD). Ages 14-24."
+  },
+  {
+    "name": "Project Hospitality Youth Drop-In Center",
+    "category": "community-specific",
+    "boroughs": [
+      "Staten Island"
+    ],
+    "description": "Runaway and homeless youth drop-in center funded by NYC DYCD: a safe space for young people ages 14 to 24, with no appointment needed. Staff connect youth to food, shelter, counseling and other services.",
+    "url": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
+    "phone": "718-876-4752",
+    "address": "27 Port Richmond Avenue, Staten Island, NY 10302",
+    "services": [
+      "youth",
+      "drop-in",
+      "shelter referral"
+    ],
+    "verified_from": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
+    "verified_on": "2026-12-02",
+    "confidence": "high",
+    "notes": "Open 24/7 (NYC DYCD). Ages 14-24. Separate from Project Hospitality's adult drop-in at 150 Richmond Terrace."
   },
   {
     "name": "National Harm Reduction Coalition",

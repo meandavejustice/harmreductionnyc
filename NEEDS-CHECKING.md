@@ -8,7 +8,7 @@ Researched 2026-10-07. Main source: NYS DOH syringe program directory dated 2026
 - **AIDS Center of Queens County**: site and state directory disagree on addresses, so address is blank.
 - **Positive Health Project** (now under Housing Works, 301 W 37th St): floor and hours differ by source.
 - **OnPoint NYC**: hours differ between city, state and OnPoint's own site, so no hours are listed.
-- **Ali Forney Center**: calls its drop-in 24/7 but lists limited hours.
+- **Ali Forney Center**: calls its drop-in 24/7 (NYC DYCD agrees as of May 2026) but its site has listed limited hours.
 
 ## Couldn't confirm on the org's own site (marked `medium`)
 - Bronx Móvil and Family Services Network of NY (sites failed TLS; both are in the state directory).
