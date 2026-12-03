@@ -856,9 +856,9 @@
       "doxy-PEP"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Express testing clinic also on site. Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Fri 8:30am-3:30pm. Express testing clinic on the same floor: Mon & Wed-Fri 8:30am-3:30pm, Tue until 7pm. Rapid results currently unavailable (expect results in about 7 days). Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Central Harlem Sexual Health Clinic",
@@ -879,9 +879,9 @@
       "abortion pill"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Fri 8:30am-3:30pm. Reopened for full services. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Morrisania Sexual Health Clinic",
@@ -901,9 +901,9 @@
       "doxy-PEP"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Fri 8:30am-3:30pm. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Fort Greene Sexual Health Clinic",
@@ -914,7 +914,7 @@
     "description": "Free or low-cost walk-in sexual health care regardless of immigration status or insurance, including HIV/STI testing, PrEP, PEP and doxy-PEP.",
     "url": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
     "phone": "347-396-7959",
-    "address": "295 Flatbush Avenue Extension, Brooklyn, NY 11201",
+    "address": "295 Flatbush Avenue Extension, 2nd Floor, Brooklyn, NY 11201",
     "services": [
       "HIV testing",
       "STI testing",
@@ -924,9 +924,9 @@
       "abortion pill"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Express testing clinic also on site. Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Main clinic on the 2nd floor, Mon-Fri 8:30am-3:30pm. Express testing clinic on the 1st floor: Mon & Wed-Fri 8:30am-3:30pm, Tue until 7pm. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Jamaica Sexual Health Clinic",
@@ -947,9 +947,9 @@
       "abortion pill"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Fri 8:30am-3:30pm. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC Health Dept Corona Sexual Health Clinic",
@@ -969,9 +969,9 @@
       "doxy-PEP"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-03",
     "confidence": "high",
-    "notes": "Mon-Fri 8:30am-3:30pm (some evening hours). Hotline is shared across clinics."
+    "notes": "Mon-Wed & Fri 8:30am-3:30pm, Thu until 7:15pm. Testing-only visits are walk-in; book other services via the hotline (Mon-Fri 9am-3:30pm). May close early once capacity is reached; opens at 10am on the third Tuesday of each month."
   },
   {
     "name": "NYC 24/7 PEP Hotline",
