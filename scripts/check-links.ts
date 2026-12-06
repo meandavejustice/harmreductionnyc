@@ -20,8 +20,9 @@ type Verdict = "ok" | "warn" | "fail";
 type Result = { verdict: Verdict; detail: string; url: string; names: string[] };
 
 // Status codes that a bot wall, rate limiter or login gate returns for a page
-// that works fine in a browser.
-const BLOCKED_STATUSES = new Set([401, 403, 406, 429, 451, 999]);
+// that works fine in a browser. 405 on a plain GET is a WAF refusal (e.g.
+// dental.nyu.edu), not a missing page.
+const BLOCKED_STATUSES = new Set([401, 403, 405, 406, 429, 451, 999]);
 // Network errors where the host clearly no longer exists or has a broken cert.
 const DEAD_ERRORS = new Set(["ENOTFOUND", "CERT_HAS_EXPIRED", "ERR_TLS_CERT_ALTNAME_INVALID"]);
 

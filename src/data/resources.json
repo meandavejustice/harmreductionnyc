@@ -338,7 +338,8 @@
       "HIV testing",
       "HCV",
       "buprenorphine",
-      "case management"
+      "case management",
+      "wound care"
     ],
     "verified_from": "https://onpointnyc.org",
     "verified_on": "2026-10-07",
@@ -366,7 +367,8 @@
       "HIV testing",
       "HCV",
       "buprenorphine",
-      "Spanish"
+      "Spanish",
+      "wound care"
     ],
     "verified_from": "https://onpointnyc.org",
     "verified_on": "2026-10-07",
@@ -1094,10 +1096,14 @@
     "services": [
       "drop-in",
       "24/7",
-      "shelter referral"
+      "shelter referral",
+      "showers",
+      "laundry",
+      "meals",
+      "clothing"
     ],
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
-    "verified_on": "2026-12-01",
+    "verified_on": "2026-12-06",
     "confidence": "high",
     "notes": "Between 7th and 8th Aves. Open 24/7 including holidays (NYC 311). Subway: A, C, E, 1, 2, 3 to 34 St-Penn Station. No phone listed; call 311."
   },
@@ -1114,10 +1120,14 @@
     "services": [
       "drop-in",
       "24/7",
-      "shelter referral"
+      "shelter referral",
+      "showers",
+      "laundry",
+      "meals",
+      "clothing"
     ],
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
-    "verified_on": "2026-12-01",
+    "verified_on": "2026-12-06",
     "confidence": "high",
     "notes": "At Lafayette Ave. Open 24/7 including holidays (NYC 311). Subway: 6 to Hunts Point Av. No phone listed; call 311."
   },
@@ -1134,10 +1144,14 @@
     "services": [
       "drop-in",
       "24/7",
-      "shelter referral"
+      "shelter referral",
+      "showers",
+      "laundry",
+      "meals",
+      "clothing"
     ],
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
-    "verified_on": "2026-12-01",
+    "verified_on": "2026-12-06",
     "confidence": "high",
     "notes": "Between Sackman St and Jardine Pl. Open 24/7 including holidays (NYC 311). Subway: A to Broadway Junction. No phone listed; call 311."
   },
@@ -1154,10 +1168,14 @@
     "services": [
       "drop-in",
       "24/7",
-      "shelter referral"
+      "shelter referral",
+      "showers",
+      "laundry",
+      "meals",
+      "clothing"
     ],
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
-    "verified_on": "2026-12-01",
+    "verified_on": "2026-12-06",
     "confidence": "high",
     "notes": "Between Wall St and Schuyler St, a short walk from the St. George ferry terminal. Open 24/7 including holidays (NYC 311). 311 now lists this address instead of 25 Central Ave. No phone listed; call 311."
   },
@@ -1174,10 +1192,14 @@
     "services": [
       "drop-in",
       "24/7",
-      "shelter referral"
+      "shelter referral",
+      "showers",
+      "laundry",
+      "meals",
+      "clothing"
     ],
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
-    "verified_on": "2026-12-01",
+    "verified_on": "2026-12-06",
     "confidence": "high",
     "notes": "Between 6th and 7th Aves. Open 24/7 including holidays (NYC 311). Subway: 1, 2, 3, F, L, M to 14 St/6 Av. No phone listed; call 311."
   },
@@ -1194,10 +1216,14 @@
     "services": [
       "drop-in",
       "24/7",
-      "shelter referral"
+      "shelter referral",
+      "showers",
+      "laundry",
+      "meals",
+      "clothing"
     ],
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
-    "verified_on": "2026-12-01",
+    "verified_on": "2026-12-06",
     "confidence": "high",
     "notes": "Between W 51st and W 52nd Sts. Open 24/7 including holidays (NYC 311). Subway: C, E to 50 St. No phone listed; call 311."
   },
@@ -1214,10 +1240,14 @@
     "services": [
       "drop-in",
       "24/7",
-      "shelter referral"
+      "shelter referral",
+      "showers",
+      "laundry",
+      "meals",
+      "clothing"
     ],
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
-    "verified_on": "2026-12-01",
+    "verified_on": "2026-12-06",
     "confidence": "high",
     "notes": "At 102nd St. Open 24/7 including holidays (NYC 311). Subway: A to Rockaway Blvd or J to 104 St. No phone listed; call 311."
   },
@@ -1234,10 +1264,14 @@
     "services": [
       "drop-in",
       "24/7",
-      "shelter referral"
+      "shelter referral",
+      "showers",
+      "laundry",
+      "meals",
+      "clothing"
     ],
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
-    "verified_on": "2026-12-01",
+    "verified_on": "2026-12-06",
     "confidence": "high",
     "notes": "At Archer Ave. Open 24/7 including holidays (NYC 311). Subway: F to 179 St/Jamaica Center or E, J, Z to Jamaica Center-Parsons/Archer. No phone listed; call 311."
   },
@@ -1365,7 +1399,7 @@
   },
   {
     "name": "IDNYC",
-    "category": "food-benefits",
+    "category": "documents-mail",
     "boroughs": [
       "Citywide"
     ],
@@ -2098,7 +2132,7 @@
   },
   {
     "name": "Project Renewal Fort Washington Dental Clinic",
-    "category": "dental-medical",
+    "category": "health-care",
     "boroughs": [
       "Manhattan"
     ],
@@ -2121,7 +2155,7 @@
   },
   {
     "name": "Care for the Homeless – Dental Care",
-    "category": "dental-medical",
+    "category": "health-care",
     "boroughs": [
       "Citywide"
     ],
@@ -2148,7 +2182,7 @@
   },
   {
     "name": "NYC Health + Hospitals Dental Care",
-    "category": "dental-medical",
+    "category": "health-care",
     "boroughs": [
       "Citywide"
     ],
@@ -2174,7 +2208,7 @@
   },
   {
     "name": "NYU Dentistry Urgent Care (walk-in)",
-    "category": "dental-medical",
+    "category": "health-care",
     "boroughs": [
       "Manhattan"
     ],
@@ -2197,7 +2231,7 @@
   },
   {
     "name": "Columbia-Harlem Homeless Medical Partnership (CHHMP) Dental",
-    "category": "dental-medical",
+    "category": "health-care",
     "boroughs": [
       "Manhattan"
     ],
@@ -2223,7 +2257,7 @@
   },
   {
     "name": "Ryan Health",
-    "category": "dental-medical",
+    "category": "health-care",
     "boroughs": [
       "Manhattan"
     ],
@@ -2244,7 +2278,7 @@
   },
   {
     "name": "NYC Health Dept Low-Cost Dental Clinic List",
-    "category": "dental-medical",
+    "category": "health-care",
     "boroughs": [
       "Citywide"
     ],
@@ -2262,5 +2296,207 @@
     "verified_on": "2026-12-06",
     "confidence": "high",
     "notes": "PDF dated August 2024. Call clinics directly about fees, hours and insurance."
+  },
+  {
+    "name": "NYC Health + Hospitals Street Health Outreach & Wellness (SHOW) Vans",
+    "category": "health-care",
+    "boroughs": [
+      "Citywide"
+    ],
+    "description": "Free medical vans that park at set street locations for people who are unsheltered, with wound care, basic medical care, Narcan and hygiene kits.",
+    "url": "https://nychealthandhospitals.org/street-health-outreach-wellness-mobile-units",
+    "phone": null,
+    "address": null,
+    "services": [
+      "wound care",
+      "street medicine",
+      "mobile van",
+      "medical care",
+      "naloxone",
+      "hygiene kits",
+      "substance use referral",
+      "walk-up"
+    ],
+    "verified_from": "https://nychealthandhospitals.org/street-health-outreach-wellness-mobile-units",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "No appointment. Each stop has set days, usually 9:30am-4:30pm or 8:30am-3:30pm; check the page for the stop near you."
+  },
+  {
+    "name": "NYC Code Blue (extreme cold)",
+    "category": "cold-weather",
+    "boroughs": [
+      "Citywide"
+    ],
+    "description": "When the city declares Code Blue, shelters, DHS drop-in centers and over 50 hospitals take in anyone who walks in, and warming centers and warming buses may open.",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-03702",
+    "phone": "311",
+    "address": null,
+    "services": [
+      "Code Blue",
+      "warming center",
+      "warming bus",
+      "cold weather",
+      "shelter",
+      "no turn away",
+      "winter"
+    ],
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-03702",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "Call 311 to send outreach to someone out in the cold, or 911 if they need medical help. Warming site locations are posted on the 311 page by borough when they open."
+  },
+  {
+    "name": "New York Cares Coat Drive – Walk-In Coat Sites",
+    "category": "cold-weather",
+    "boroughs": [
+      "Manhattan"
+    ],
+    "description": "Walk-in sites that hand out donated winter coats with no ID or voucher needed.",
+    "url": "https://www.newyorkcares.org/coat-drive/need-coats",
+    "phone": null,
+    "address": null,
+    "services": [
+      "coats",
+      "winter clothing",
+      "no ID needed",
+      "walk-in"
+    ],
+    "verified_from": "https://www.newyorkcares.org/coat-drive/need-coats",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "St. Bartholomew's Church, 108 E 51st St (51st St entrance): Wednesdays 5-6pm from Nov 11, 2026. Rauschenbusch Metro Ministries, 410 W 40th St: Tuesdays 1:15-2:30pm, first 50 people, Nov 3, 2026 to Mar 23, 2027. Coats aren't guaranteed on any given day."
+  },
+  {
+    "name": "NYC DHS Drop-In Centers – Showers & Laundry",
+    "category": "hygiene",
+    "boroughs": [
+      "Citywide"
+    ],
+    "description": "The city's 24/7 drop-in centers for adults who are homeless have showers and laundry, plus hot meals, clothing and help getting into shelter. Open to everyone.",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
+    "phone": "311",
+    "address": null,
+    "services": [
+      "showers",
+      "laundry",
+      "meals",
+      "clothing",
+      "24/7",
+      "drop-in"
+    ],
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528; https://access.nyc.gov/programs/homeless-intake-shelters-and-drop-in-centers-dics/",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "8 centers: The Living Room (Bronx), Gathering Place (Brooklyn), Olivieri Center, Paul's Place and 9th Avenue (Manhattan), QDIC and Union Hall (Queens), Project Hospitality (Staten Island). Each is also listed under Housing & shelter."
+  },
+  {
+    "name": "LinkNYC Kiosks",
+    "category": "phones-internet",
+    "boroughs": [
+      "Citywide"
+    ],
+    "description": "Street kiosks across the city with free Wi-Fi, free phone calls anywhere in the U.S., USB phone charging and a 911 button.",
+    "url": "https://link.nyc/faq.html",
+    "phone": "844-546-5692",
+    "address": null,
+    "services": [
+      "free calls",
+      "phone charging",
+      "Wi-Fi",
+      "911",
+      "internet"
+    ],
+    "verified_from": "https://link.nyc/faq.html",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "Find the nearest kiosk on the map at link.nyc/find-a-link.html. Bring your own USB cable. Press the red button twice to reach 911."
+  },
+  {
+    "name": "Lifeline Phone Service (New York)",
+    "category": "phones-internet",
+    "boroughs": [
+      "Statewide"
+    ],
+    "description": "Federal and state program that cuts the cost of phone or wireless service for people on SNAP, Medicaid, SSI, public assistance or with low income.",
+    "url": "https://dps.ny.gov/lifeline-telephone-service",
+    "phone": "800-234-9473",
+    "address": null,
+    "services": [
+      "phone",
+      "cell phone",
+      "Lifeline",
+      "SNAP",
+      "Medicaid",
+      "SSI",
+      "low income"
+    ],
+    "verified_from": "https://dps.ny.gov/lifeline-telephone-service",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "Apply through USAC (usac.org), or through a phone company if you qualify through a state program. One Lifeline benefit per household; renew every year. Some wireless companies offer free phones with Lifeline, but that depends on the company."
+  },
+  {
+    "name": "NYC Birth Certificates (Office of Vital Records)",
+    "category": "documents-mail",
+    "boroughs": [
+      "Citywide"
+    ],
+    "description": "How to order a copy of a birth certificate for anyone born in New York City, online, by mail or in person.",
+    "url": "https://portal.311.nyc.gov/article/?kanumber=KA-01012",
+    "phone": "311",
+    "address": "125 Worth Street, Room 119 (enter at 45 Lafayette Street), New York, NY 10013",
+    "services": [
+      "birth certificate",
+      "documents",
+      "replace ID",
+      "IDNYC accepted"
+    ],
+    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-01012",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "$15 a copy plus a processing fee ($2.75 in person, $9.30 online, $7.50 by mail); no cash in person. In person is Mon-Fri 9am-3:30pm by appointment, and an IDNYC counts as photo ID. No fee waiver for homelessness is listed. Without any documents, email nycdohvr@health.nyc.gov for help."
+  },
+  {
+    "name": "Social Security Card Replacement",
+    "category": "documents-mail",
+    "boroughs": [
+      "National"
+    ],
+    "description": "Replacement Social Security cards are free. Request one online, by phone or at a Social Security office, and never pay a website to do it.",
+    "url": "https://www.ssa.gov/number-card/replace-card",
+    "phone": "800-772-1213",
+    "address": null,
+    "services": [
+      "Social Security card",
+      "documents",
+      "replace ID",
+      "free"
+    ],
+    "verified_from": "https://www.ssa.gov/number-card/replace-card; https://oig.ssa.gov/scam-alerts/2026-03-10-ssa-provides-new-and-replacement-social-security-cards-for-free/",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "Phone line is Mon-Fri 8am-7pm; tell them you want a replacement card."
+  },
+  {
+    "name": "Coalition for the Homeless – Emergency Mail Program",
+    "category": "documents-mail",
+    "boroughs": [
+      "Citywide"
+    ],
+    "description": "Free mailing address and mail pickup for people who are currently homeless, so you can get benefits letters, IDs and court mail.",
+    "url": "https://www.coalitionforthehomeless.org/get-help/help-with-something-else/mailing-addresses-homeless/",
+    "phone": "212-776-2000",
+    "address": "129 Fulton Street, New York, NY 10038",
+    "services": [
+      "mail",
+      "mailing address",
+      "free",
+      "benefits letters"
+    ],
+    "verified_from": "https://www.coalitionforthehomeless.org/get-help/help-with-something-else/mailing-addresses-homeless/",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "Sign up in person at the Crisis Intervention Program. Hours aren't posted, so call first."
   }
 ]
