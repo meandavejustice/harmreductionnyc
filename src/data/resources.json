@@ -1337,10 +1337,10 @@
     "services": [
       "food"
     ],
-    "verified_from": "https://holyapostlesnyc.org/",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://holyapostlesnyc.org",
+    "verified_on": "2026-12-06",
     "confidence": "high",
-    "notes": "Meals Mon-Fri 10:30am-12:30pm; pantry Tue-Thu."
+    "notes": "Hot meals to go Mon-Fri 10:30am-12:30pm. Pantry Tue-Thu 9:30-11am and 1:30-3pm."
   },
   {
     "name": "ACCESS NYC",
@@ -2037,22 +2037,23 @@
     "boroughs": [
       "Manhattan"
     ],
-    "phone": "800-269-3791",
+    "phone": "212-226-6214",
     "address": "227 Bowery, New York, NY",
-    "verified_on": "2026-10-12",
-    "confidence": "medium",
-    "notes": "Phone is 1-800-BOWERY-1 from bowery.org.",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "Meals at 227 Bowery 7 days a week, no ID needed: breakfast 8am, lunch 1pm, dinner 5:30pm (to-go on request). Showers and clothing at 227 Bowery, first come first served, start 9:30am: women Mondays (first 15, register 7-8am), men Wed-Fri (first 20, line up 6-6:30am). Overnight shelter up to 7 days at 90 Lafayette St: intake daily 3pm (women), 3:45pm (men). Help line 212-226-6214; 1-800-BOWERY-1 is the general line.",
     "name": "The Bowery Mission",
     "category": "food-benefits",
     "description": "Free meals three times a day on the Bowery, plus showers, clothing and shelter programs.",
-    "url": "https://www.bowery.org",
+    "url": "https://www.bowery.org/get-help/",
     "services": [
       "food",
       "3 meals a day",
       "showers",
-      "clothing"
+      "clothing",
+      "shelter"
     ],
-    "verified_from": "Outreach worker feedback to outreach@dontforgetthestreets.com, Oct 2026"
+    "verified_from": "https://www.bowery.org/get-help/"
   },
   {
     "boroughs": [
