@@ -14,6 +14,8 @@ Researched 2026-10-07. Main source: NYS DOH syringe program directory dated 2026
 - Bronx Móvil and Family Services Network of NY (sites failed TLS; both are in the state directory).
 - Bellevue Street Health Outreach (no program page; state directory only).
 - OASAS treatment finder, N-CAP naloxone co-pay, HepCAP (confirmed only via city pages).
+- Columbia CHHMP dental: no posted hours; day and location come from a 2023 article.
+- Ryan Health: which sites have dental, and whether the sliding fee covers dental.
 - NEXT Distro (New York coverage unclear). Covenant House NY (main site rate-limited).
 
 ## Left out on purpose

@@ -2095,5 +2095,172 @@
       "mental health"
     ],
     "verified_from": "https://www.mountsinai.org/locations/behavioral-health-center"
+  },
+  {
+    "name": "Project Renewal Fort Washington Dental Clinic",
+    "category": "dental-medical",
+    "boroughs": [
+      "Manhattan"
+    ],
+    "description": "Dental clinic in Washington Heights run by a homeless services nonprofit, open to anyone who needs care, not just Project Renewal clients.",
+    "url": "https://www.projectrenewal.org/our_work/dental/",
+    "phone": "646-777-2274",
+    "address": "651 West 168th Street, New York, NY",
+    "services": [
+      "dental",
+      "cleanings",
+      "X-rays",
+      "fillings",
+      "dentures",
+      "teeth"
+    ],
+    "verified_from": "https://www.projectrenewal.org/our_work/dental/",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "Mon-Thu 8:30am-12pm and 1pm-4pm. Call to make an appointment; fees aren't listed on the site, so ask about cost when you call."
+  },
+  {
+    "name": "Care for the Homeless – Dental Care",
+    "category": "dental-medical",
+    "boroughs": [
+      "Citywide"
+    ],
+    "description": "Health centers for people who are homeless or unstably housed, with dental care offered regardless of ability to pay.",
+    "url": "https://www.careforthehomeless.org/health-services/",
+    "phone": "833-423-4273",
+    "address": null,
+    "services": [
+      "dental",
+      "cleanings",
+      "X-rays",
+      "fillings",
+      "extractions",
+      "dentures",
+      "toothache",
+      "primary care",
+      "podiatry",
+      "homeless"
+    ],
+    "verified_from": "https://www.careforthehomeless.org/health-services/",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "About 15 sites. Walk-ins are taken at its Open Access health centers, but not every site has a dentist, so call the 24/7 line to find the nearest dental site."
+  },
+  {
+    "name": "NYC Health + Hospitals Dental Care",
+    "category": "dental-medical",
+    "boroughs": [
+      "Citywide"
+    ],
+    "description": "Public hospital system offering dental care to all New Yorkers regardless of ability to pay, with a sliding fee for uninsured patients and NYC Care members.",
+    "url": "https://www.nychealthandhospitals.org/services/dental-care/",
+    "phone": "844-692-4692",
+    "address": null,
+    "services": [
+      "dental",
+      "cleanings",
+      "fillings",
+      "extractions",
+      "dentures",
+      "emergency dental",
+      "uninsured",
+      "NYC Care",
+      "sliding scale"
+    ],
+    "verified_from": "https://www.nychealthandhospitals.org/services/dental-care/; https://www.nyccare.nyc/your-health-care-services/",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "Call 1-844-NYC-4NYC for an appointment. If you have no insurance and can't get it, enroll in NYC Care (1-646-NYC-CARE) for low-cost care; immigration status doesn't matter for NYC Care. Medicaid covers dental in New York."
+  },
+  {
+    "name": "NYU Dentistry Urgent Care (walk-in)",
+    "category": "dental-medical",
+    "boroughs": [
+      "Manhattan"
+    ],
+    "description": "Walk-in, first-come first-served emergency dental care at NYU's dental school, with lower fees than private dentists and Medicaid accepted.",
+    "url": "https://dental.nyu.edu/patientcare/emergency-services-urgent-care.html",
+    "phone": null,
+    "address": "345 East 24th Street (at 1st Avenue), New York, NY 10010",
+    "services": [
+      "dental",
+      "emergency dental",
+      "toothache",
+      "walk-in",
+      "extractions",
+      "Medicaid"
+    ],
+    "verified_from": "https://dental.nyu.edu/patientcare/emergency-services-urgent-care.html; https://dental.nyu.edu/patientcare.html",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "Urgent care Mon & Wed 8am-6pm, Tue & Thu 8am-3:30pm, Fri 8am-1pm. $75 for the exam and X-rays; treatment to relieve pain costs extra. Bring photo ID and proof of address. When closed, go to Bellevue's emergency room (462 1st Ave)."
+  },
+  {
+    "name": "Columbia-Harlem Homeless Medical Partnership (CHHMP) Dental",
+    "category": "dental-medical",
+    "boroughs": [
+      "Manhattan"
+    ],
+    "description": "Free student-run clinic in West Harlem for unhoused, uninsured and underinsured people, with dental screenings and care on Columbia's dental van.",
+    "url": "https://www.dental.columbia.edu/michael-yuan-student-run-free-clinic-chhmp-dental",
+    "phone": "212-305-2862",
+    "address": null,
+    "services": [
+      "dental",
+      "free",
+      "cleanings",
+      "fillings",
+      "emergency extractions",
+      "oral cancer screening",
+      "Medicaid help",
+      "primary care",
+      "homeless"
+    ],
+    "verified_from": "https://www.dental.columbia.edu/michael-yuan-student-run-free-clinic-chhmp-dental; https://www.dental.columbia.edu/news/dental-students-providing-care-through-columbia-harlem-homeless-medical-partnership",
+    "verified_on": "2026-12-06",
+    "confidence": "medium",
+    "notes": "Clinic hours aren't posted. A 2023 Columbia article places it at St. Mary's Episcopal Church (521 W 126th St) on the 1st and 3rd Tuesday of the month; the phone is Columbia Dental's general line. Call to confirm before going."
+  },
+  {
+    "name": "Ryan Health",
+    "category": "dental-medical",
+    "boroughs": [
+      "Manhattan"
+    ],
+    "description": "Community health centers with dental and primary care that never turn anyone away for inability to pay, using a sliding fee based on income.",
+    "url": "https://ryanhealth.org/become-a-patient",
+    "phone": "212-749-1820",
+    "address": null,
+    "services": [
+      "dental",
+      "primary care",
+      "sliding scale",
+      "uninsured"
+    ],
+    "verified_from": "https://ryanhealth.org/become-a-patient",
+    "verified_on": "2026-12-06",
+    "confidence": "medium",
+    "notes": "Several Manhattan sites; call to ask which one has dental. The site doesn't say whether the sliding fee covers dental."
+  },
+  {
+    "name": "NYC Health Dept Low-Cost Dental Clinic List",
+    "category": "dental-medical",
+    "boroughs": [
+      "Citywide"
+    ],
+    "description": "The city's borough-by-borough list of low-cost dental clinics, including dental schools and community health centers.",
+    "url": "https://www.nyc.gov/assets/doh/downloads/pdf/oralhealth/dental-all-boroughs.pdf",
+    "phone": null,
+    "address": null,
+    "services": [
+      "dental",
+      "low-cost",
+      "clinic list",
+      "dental schools"
+    ],
+    "verified_from": "https://www.nyc.gov/assets/doh/downloads/pdf/oralhealth/dental-all-boroughs.pdf",
+    "verified_on": "2026-12-06",
+    "confidence": "high",
+    "notes": "PDF dated August 2024. Call clinics directly about fees, hours and insurance."
   }
 ]

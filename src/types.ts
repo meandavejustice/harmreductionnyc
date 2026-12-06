@@ -5,6 +5,7 @@ export const CATEGORIES = {
   hotlines: "Hotlines",
   treatment: "Treatment on demand",
   "sexual-health": "HIV, HCV & sexual health",
+  "dental-medical": "Dental & medical care",
   "housing-shelter": "Housing & shelter",
   "food-benefits": "Food, ID & benefits",
   legal: "Legal help",
