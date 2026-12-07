@@ -192,9 +192,104 @@ const html = `<!doctype html>
 <footer>
   <p>Something wrong, closed, or missing? <a href="${site.editUrl}">Tell us</a>. Services change often, so call ahead when you can.</p>
   <p>Directory last checked ${time(lastChecked)}. Not medical advice. In an emergency, call 911.</p>
-  <p>Maintained by <a href="${site.orgUrl}">${esc(site.orgName)}</a>. <a href="${site.donateUrl}">Support this work</a>.</p>
+  <p>Maintained by <a href="${site.orgUrl}">${esc(site.orgName)}</a>. <a href="${site.donateUrl}">Support this work</a>. <a href="/press/">Press</a>.</p>
 </footer>
 <script src="/filter.js" defer></script>
+</body>
+</html>
+`;
+
+
+// --- press kit ------------------------------------------------------------
+
+const count = (pred: (r: Resource) => boolean) => resources.filter(pred).length;
+const boroughCounts = BOROUGHS.slice(0, 5).map((b) => `${b} ${count((r) => r.boroughs.includes(b))}`).join(", ");
+const wideCount = count((r) => r.boroughs.every((b) => !BOROUGHS.slice(0, 5).includes(b)));
+const categoryCounts = [...byCategory]
+  .sort((a, b) => b.items.length - a.items.length)
+  .map((c) => `${c.label} ${c.items.length}`)
+  .join(", ");
+
+const shots = [
+  { file: "phone-light.png", alt: "harmreductionnyc.com on a phone: emergency banner, search box and the first syringe service listings", caption: "Phone, light mode" },
+  { file: "phone-dark.png", alt: "harmreductionnyc.com on a phone in dark mode, filtered to showers", caption: "Phone, dark mode, searching “showers”" },
+  { file: "desktop.png", alt: "harmreductionnyc.com on a laptop screen showing listing cards in a grid", caption: "Desktop" },
+];
+
+const pressTitle = "Press kit · Harm Reduction NYC";
+const pressDescription = "Facts, boilerplate, screenshots and contact for reporters covering harmreductionnyc.com.";
+const pressHtml = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(pressTitle)}</title>
+<meta name="description" content="${esc(pressDescription)}">
+<link rel="canonical" href="${pageUrl("press/index.html")}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Harm Reduction NYC">
+<meta property="og:title" content="${esc(pressTitle)}">
+<meta property="og:description" content="${esc(pressDescription)}">
+<meta property="og:url" content="${pageUrl("press/index.html")}">
+<meta property="og:image" content="${pageUrl("press/phone-light.png")}">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="press">
+<header class="hero">
+  <p class="crumb"><a href="/">harmreductionnyc.com</a></p>
+  <h1>Press kit</h1>
+  <p>Everything you need to write about harmreductionnyc.com. Screenshots and the logo are free to use with credit to Don't Forget the Streets.</p>
+</header>
+
+<main>
+  <section aria-labelledby="contact">
+    <h2 id="contact">Press contact</h2>
+    <p>${esc(site.pressContact)}, ${esc(site.orgName)}<br>
+    <a href="mailto:${site.pressEmail}">${site.pressEmail}</a></p>
+    <p>We can arrange interviews, an outreach shift with our volunteers on a Thursday night on the Lower East Side, and introductions to providers who have confirmed their listings.</p>
+  </section>
+
+  <section aria-labelledby="facts">
+    <h2 id="facts">Fact sheet</h2>
+    <dl class="facts">
+      <dt>What it is</dt><dd>A free directory of harm reduction and street services in New York City.</dd>
+      <dt>Launched</dt><dd>${esc(site.launched)}</dd>
+      <dt>Listings</dt><dd>${resources.length} services in ${byCategory.length} categories (last checked ${time(lastChecked)})</dd>
+      <dt>By borough</dt><dd>${boroughCounts}, plus ${wideCount} citywide, statewide or national services</dd>
+      <dt>By category</dt><dd>${esc(categoryCounts)}</dd>
+      <dt>How to search</dt><dd>Plain words (“showers,” “Spanish,” “Bronx”), a borough filter, tap to call and tap for directions</dd>
+      <dt>Privacy</dt><dd>No app, no login, no ads, no tracking</dd>
+      <dt>Built for</dt><dd>Cheap phones on weak signal: one light page, and every listing still shows without JavaScript</dd>
+      <dt>How listings are checked</dt><dd>Volunteers check each listing by hand against the provider's own website and the New York State syringe program directory. Every listing shows the date it was last checked, and providers are invited to confirm their own.</dd>
+      <dt>Cost</dt><dd>Free to use. Built and maintained by volunteers.</dd>
+      <dt>Code and data</dt><dd>Open source: <a href="${site.repoUrl}">${esc(site.repoUrl.replace("https://", ""))}</a>. The full listing data is at <a href="/resources.json">/resources.json</a>.</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="about">
+    <h2 id="about">Boilerplate</h2>
+    <h3>One line</h3>
+    <p class="copy">harmreductionnyc.com is a free directory of New York City harm reduction services, maintained by the volunteer outreach group Don't Forget the Streets.</p>
+    <h3>About harmreductionnyc.com</h3>
+    <p class="copy">harmreductionnyc.com is a free, plain directory of ${resources.length} harm reduction and street services across New York City's five boroughs, from syringe programs, overdose prevention centers and naloxone to shelter, Code Blue warming centers, showers, dental care, phones and replacement IDs. It needs no app or login, has no ads or tracking, and shows the date each listing was last checked.</p>
+    <h3>About Don't Forget the Streets</h3>
+    <p class="copy">${esc(site.orgName)} is a volunteer-run harm reduction outreach group in New York City. For more than six years, volunteers have walked the Lower East Side on Thursday nights with naloxone, supplies and information. The group also runs naloxone trainings and tabling, and is fiscally sponsored by Pact Collective, a 501(c)(3). <a href="${site.orgUrl}">${esc(site.orgUrl.replace("https://", ""))}</a></p>
+  </section>
+
+  <section aria-labelledby="images">
+    <h2 id="images">Screenshots and logo</h2>
+    <ul class="shots">
+      ${shots.map((s) => `<li><figure><a href="/press/${s.file}"><img src="/press/${s.file}" alt="${esc(s.alt)}" loading="lazy"></a><figcaption>${esc(s.caption)} · <a href="/press/${s.file}" download>Download PNG</a></figcaption></figure></li>`).join("\n      ")}
+      <li><figure><a href="/press/logo.svg"><img class="logo" src="/press/logo.svg" alt="Harm Reduction NYC logo" loading="lazy"></a><figcaption>Logo · <a href="/press/logo.svg" download>SVG</a> · <a href="/press/logo.png" download>PNG</a></figcaption></figure></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>In an emergency, call 911. For the directory itself, go to <a href="/">harmreductionnyc.com</a>.</p>
+</footer>
 </body>
 </html>
 `;
@@ -207,7 +302,9 @@ cpSync(new URL("public/", root), dist, { recursive: true });
 // only needs adding here to be indexed.
 const pages: { file: string; html: string; lastmod: string }[] = [
   { file: "index.html", html, lastmod: lastChecked },
+  { file: "press/index.html", html: pressHtml, lastmod: lastChecked },
 ];
+mkdirSync(new URL("press/", dist), { recursive: true });
 for (const p of pages) writeFileSync(new URL(p.file, dist), p.html);
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

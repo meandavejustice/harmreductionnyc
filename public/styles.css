@@ -126,3 +126,19 @@ footer { margin-top: 3rem; padding-bottom: 3rem; border-top: 1px solid var(--lin
   .btn, .btn:first-child { display: inline; border: 0; padding: 0; min-height: 0; background: none; color: #000; font-weight: normal; }
   .actions a[href^="http"]:not([href*="google.com/maps"])::after { content: " " attr(href); font-size: 9pt; word-break: break-all; }
 }
+
+/* Press kit (/press/) */
+.press .crumb { margin: 1rem 0 0; font-size: .9rem; }
+.press main section { margin-bottom: 2rem; }
+.press h3 { font-size: 1rem; margin: 1rem 0 .25rem; }
+.facts { display: grid; grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr); gap: .5rem 1rem; margin: 0; }
+.facts dt { font-weight: 600; }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 40rem) { .facts { grid-template-columns: minmax(0, 1fr); gap: 0; } .facts dd { margin-bottom: .75rem; } }
+.copy { background: var(--card); border: 1px solid var(--line); border-radius: .5rem; padding: .75rem 1rem; max-width: 45rem; }
+.shots { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+.shots figure { margin: 0; }
+.shots img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: .5rem; background: var(--card); }
+.shots img.logo { padding: 2rem; aspect-ratio: 1; object-fit: contain; }
+.shots figcaption { font-size: .85rem; color: var(--muted); margin-top: .35rem; }
+.shots figcaption a { display: inline-flex; align-items: center; min-height: 2.75rem; }
