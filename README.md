@@ -6,7 +6,7 @@ A plain, fast directory of harm reduction resources in New York City, maintained
 [Don't Forget the Streets](https://dontforgetthestreets.com).
 
 Built for someone on a cracked phone with one bar of signal: one HTML page, one CSS
-file, ~1 KB of optional JS for filtering, no framework, no tracking. Everything renders
+file, ~2 KB of optional JS for filtering, no framework, no tracking. Everything renders
 without JavaScript.
 
 ## Editing the list
@@ -24,7 +24,8 @@ All content lives in [`src/data/resources.json`](src/data/resources.json). Each 
 | `services` | Short tags. Searchable, so use words people actually type ("showers", "Spanish"). |
 | `verified_from`, `verified_on` | Where and when you confirmed it. Bump `verified_on` whenever you re-check. |
 | `confidence` | `high` = confirmed on a primary source; `medium` = secondary source, needs a call. |
-| `notes` | Anything a visitor should know (merged orgs, appointment-only, etc). |
+| `notes` | Shown on the site. Only what a visitor needs: hours, what to bring, what to ask for. Written to the visitor, not about the research. |
+| `source_notes` | Optional, never shown. Where facts came from, conflicting sources, things to re-check. `npm run check` rejects research wording ("NYS directory", "TLS", "when checked"…) in `notes`. |
 
 Volunteers who don't use git can edit the JSON right in GitHub's web editor; the
 `check` step on the pull request catches typos.
@@ -66,6 +67,6 @@ A GitHub Action (`.github/workflows/check-links.yml`) re-checks every link on th
 ## Ideas for later
 
 - Spanish translation (`resources.es.json` + a second page).
-- A printable one-page PDF per borough for tabling and outreach bags.
+- A tighter one-page PDF per borough for tabling. (Printing the site already gives a handout of whatever is filtered, e.g. `?borough=Bronx`.)
 - Map view, once addresses are filled in for the single-site entries.
 - Embed the "Running a harm reduction org" wiki under `/guide` if that project lands here.
