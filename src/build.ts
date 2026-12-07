@@ -15,6 +15,11 @@ const resources: Resource[] = JSON.parse(
 // plain HTTP. Remove a host once its certificate is fixed.
 const HTTP_ONLY_HOSTS = new Set(["fsnny1.org", "bronxmovil.org"]);
 
+// Phrases that mean a note is talking to volunteers, not visitors.
+const RESEARCH_WORDS =
+  /\b(in this session|when checked|fetch(ed)?|TLS|certificate|404|rate-limited|NYS (SSP )?directory|per NYS|lists? (it|this|the)|source|confirmed (via|in|by))\b/i;
+const PHONE = /^(\d{3}|(1-)?\d{3}-[\dA-Z]{3}-[\dA-Z]{4,})( ext\. \d+)?$/;
+
 const errors: string[] = [];
 const seen = new Set<string>();
 for (const [i, r] of resources.entries()) {
@@ -31,6 +36,10 @@ for (const [i, r] of resources.entries()) {
     errors.push(`${where}: url must be https`);
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(r.verified_on ?? "")) errors.push(`${where}: verified_on must be YYYY-MM-DD`);
+  // notes are shown to visitors. Where a fact came from belongs in source_notes or verified_from.
+  const leak = RESEARCH_WORDS.exec(r.notes ?? "");
+  if (leak) errors.push(`${where}: notes say "${leak[0]}"; move research details to source_notes`);
+  if (r.phone && !PHONE.test(r.phone)) errors.push(`${where}: phone "${r.phone}" should look like 212-555-0100, 212-555-0100 ext. 12, or 988`);
 }
 if (errors.length) {
   console.error(`resources.json has ${errors.length} problem(s):\n  ${errors.join("\n  ")}`);
@@ -46,28 +55,42 @@ if (process.argv.includes("--check")) {
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
+// Vanity numbers like 1-800-BOWERY-1 dial the matching keypad digits.
+const KEYPAD: Record<string, string> = Object.fromEntries(
+  ["ABC", "DEF", "GHI", "JKL", "MNO", "PQRS", "TUV", "WXYZ"].flatMap((ls, i) => [...ls].map((l) => [l, String(i + 2)])),
+);
+
+/** "718-526-2400 ext. 2080" -> "tel:+17185262400,2080" (the comma waits, then dials the extension). */
 const telHref = (phone: string) => {
-  const digits = phone.replace(/[^\d]/g, "");
-  return digits.length <= 4 ? `tel:${digits}` : `tel:+${digits.length === 10 ? "1" + digits : digits}`;
+  const [main, ext] = phone.split(/\s*(?:ext\.?|x)\s*(?=\d+$)/i);
+  const digits = main.toUpperCase().replace(/[A-Z]/g, (l) => KEYPAD[l]).replace(/\D/g, "");
+  const number = digits.length <= 4 ? digits : `+${digits.length === 10 ? "1" + digits : digits}`;
+  return `tel:${number}${ext ? `,${ext}` : ""}`;
 };
+
+/** "2026-10-07" -> "Oct 7, 2026" */
+const humanDate = (iso: string) =>
+  new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+
+const time = (iso: string) => `<time datetime="${iso}">${humanDate(iso)}</time>`;
+
 
 const mapHref = (address: string) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`;
 
 const card = (r: Resource) => `
-<li class="card" data-category="${r.category}" data-boroughs="${esc(r.boroughs.join("|"))}"
-    data-search="${esc([r.name, r.description, ...r.services, ...r.boroughs].join(" ").toLowerCase())}">
+<li class="card" data-category="${r.category}" data-boroughs="${esc(r.boroughs.join("|"))}">
   <h3><a href="${esc(r.url)}" rel="noopener">${esc(r.name)}</a></h3>
   <p class="where">${r.boroughs.map(esc).join(" · ")}</p>
-  <p>${esc(r.description)}</p>
+  <p class="desc">${esc(r.description)}</p>
   ${r.services.length ? `<ul class="tags">${r.services.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>` : ""}
   <p class="actions">
     ${r.phone ? `<a class="btn" href="${telHref(r.phone)}">Call ${esc(r.phone)}</a>` : ""}
-    ${r.address ? `<a class="btn" href="${mapHref(r.address)}" rel="noopener">Map: ${esc(r.address)}</a>` : ""}
-    <a class="btn" href="${esc(r.url)}" rel="noopener">Website</a>
+    ${r.address ? `<a class="btn" href="${mapHref(r.address)}" rel="noopener">Map: <span class="addr">${esc(r.address)}</span></a>` : ""}
+    <a class="btn" href="${esc(r.url)}" rel="noopener">Website<span class="sr"> for ${esc(r.name)}</span></a>
   </p>
   ${r.notes ? `<p class="note">${esc(r.notes)}</p>` : ""}
-  <p class="verified">Last checked ${r.verified_on}</p>
+  <p class="verified">Last checked ${time(r.verified_on)}.${r.confidence === "medium" ? " Not yet confirmed with the provider, so call ahead." : ""}</p>
 </li>`;
 
 const byCategory = Object.entries(CATEGORIES)
@@ -109,6 +132,7 @@ const html = `<!doctype html>
   publisher: { "@type": "Organization", name: site.orgName, url: site.orgUrl },
 }).replace(/</g, "\\u003c")}</script>
 <meta name="theme-color" content="#111111">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles.css">
 </head>
@@ -130,7 +154,7 @@ const html = `<!doctype html>
 </header>
 
 <main id="directory">
-  <form class="filters" role="search" onsubmit="return false">
+  <form class="filters" role="search" id="filters">
     <label>Search <input type="search" id="q" placeholder="naloxone, showers, Bronx, Spanish…" autocomplete="off"></label>
     <label>Borough
       <select id="borough">
@@ -147,8 +171,11 @@ const html = `<!doctype html>
     <p id="count" aria-live="polite"></p>
   </form>
 
-  <nav class="toc" aria-label="Categories">
-    ${byCategory.map((c) => `<a href="#${c.key}">${esc(c.label)}</a>`).join("")}
+  <nav aria-label="Sections">
+    <details class="toc">
+      <summary>Jump to a section</summary>
+      <ul>${byCategory.map((c) => `<li><a href="#${c.key}">${esc(c.label)}</a></li>`).join("")}</ul>
+    </details>
   </nav>
 
   ${byCategory
@@ -164,7 +191,7 @@ const html = `<!doctype html>
 
 <footer>
   <p>Something wrong, closed, or missing? <a href="${site.editUrl}">Tell us</a>. Services change often, so call ahead when you can.</p>
-  <p>Directory last checked ${lastChecked}. Not medical advice. In an emergency, call 911.</p>
+  <p>Directory last checked ${time(lastChecked)}. Not medical advice. In an emergency, call 911.</p>
   <p>Maintained by <a href="${site.orgUrl}">${esc(site.orgName)}</a>. <a href="${site.donateUrl}">Support this work</a>.</p>
 </footer>
 <script src="/filter.js" defer></script>

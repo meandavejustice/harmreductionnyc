@@ -45,5 +45,8 @@ export interface Resource {
   /** ISO date the entry was last checked against its source. */
   verified_on: string;
   confidence: "high" | "medium";
+  /** Shown to visitors: hours, what to bring, what to ask for. Never where the info came from. */
   notes: string | null;
+  /** For volunteers only, never rendered: where facts came from, conflicts between sources. */
+  source_notes?: string;
 }

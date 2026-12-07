@@ -21,7 +21,8 @@
     "verified_from": "https://www.boomhealth.org",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "Website lists 718.295.BOOM; NYS SSP directory (July 2026) lists 718-292-7718 x6474 for the program. NYS lists storefront hours Mon-Fri 9am-10pm, Sat 9am-3pm. NYC drug checking on 1st Thursdays."
+    "notes": "Storefront open Mon-Fri 9am-10pm, Sat 9am-3pm. Syringe program line: 718-292-7718 ext. 6474. Free drug checking on the 1st Thursday of the month.",
+    "source_notes": "Website lists 718.295.BOOM; NYS SSP directory (July 2026) lists 718-292-7718 x6474 and the storefront hours."
   },
   {
     "name": "Bronx Móvil",
@@ -41,7 +42,8 @@
     "verified_from": "https://health.ny.gov/diseases/aids/consumers/prevention/needles_syringes/docs/sep_hours_sites.pdf",
     "verified_on": "2026-10-07",
     "confidence": "medium",
-    "notes": "Listed in NYS SSP directory (July 2026), which points to the website for schedule; website failed TLS check in this session (certificate mismatch) so could not be confirmed directly. 2022 NYC guide noted mobile/weekend only."
+    "notes": "Mobile and weekend service; check the website or call for this week's stops.",
+    "source_notes": "Listed in NYS SSP directory (July 2026), which points to the website for schedule. Website certificate mismatch, so not confirmed directly. 2022 NYC guide noted mobile/weekend only."
   },
   {
     "name": "St. Ann's Corner of Harm Reduction (SACHR)",
@@ -64,7 +66,8 @@
     "verified_from": "Confirmed by SACHR leadership by email to outreach@dontforgetthestreets.com, Nov 2026",
     "verified_on": "2026-11-30",
     "confidence": "high",
-    "notes": "Hours Mon-Fri 6am-12am (ground floor storefront) and listed services confirmed by SACHR, Nov 2026."
+    "notes": "Open Mon-Fri 6am-12am at the ground-floor storefront.",
+    "source_notes": "Hours and services confirmed by SACHR, Nov 2026."
   },
   {
     "name": "The After Hours Project",
@@ -88,7 +91,8 @@
     "verified_from": "https://www.afterhoursproject.org",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "NYS SSP directory lists Mon-Fri 9am-5pm at 1204 Broadway (Bed-Stuy) plus other Brooklyn sites."
+    "notes": "Mon-Fri 9am-5pm at 1204 Broadway (Bed-Stuy), plus other Brooklyn sites.",
+    "source_notes": "Hours from NYS SSP directory."
   },
   {
     "name": "Family Services Network of New York (FSNNY)",
@@ -108,7 +112,8 @@
     "verified_from": "https://health.ny.gov/diseases/aids/consumers/prevention/needles_syringes/docs/sep_hours_sites.pdf",
     "verified_on": "2026-10-07",
     "confidence": "medium",
-    "notes": "Confirmed in NYS SSP directory (July 2026); also lists 1721 Pitkin Ave (East New York). Website failed TLS check in this session; confirm before printing."
+    "notes": "Also at 1721 Pitkin Ave (East New York). Call ahead to confirm hours.",
+    "source_notes": "Confirmed in NYS SSP directory (July 2026). Website certificate mismatch; confirm before printing."
   },
   {
     "name": "VOCAL-NY Harm Reduction Drop-In",
@@ -132,7 +137,8 @@
     "verified_from": "https://www.vocal-ny.org/company/",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "NYS directory: drop-in Mon-Fri 10:30am-5:30pm; 24/7 vending machine at 2640 Pitkin Ave, Brooklyn (NYC Health Dept lists it as temporarily out of service as of 2026-11-29); van in Coney Island/Brighton Beach Thursdays. NYC drug checking Wednesdays."
+    "notes": "Drop-in Mon-Fri 10:30am-5:30pm. The 24/7 vending machine at 2640 Pitkin Ave, Brooklyn, is out of service for now. Van in Coney Island and Brighton Beach on Thursdays. Free drug checking on Wednesdays.",
+    "source_notes": "Hours from NYS directory. NYC Health Dept listed the vending machine as temporarily out of service as of 2026-11-29."
   },
   {
     "name": "Alliance for Positive Change – Lower East Side Harm Reduction Center",
@@ -155,7 +161,8 @@
     "verified_from": "https://health.ny.gov/diseases/aids/consumers/prevention/needles_syringes/docs/sep_hours_sites.pdf",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "The Lower East Side Harm Reduction Center now operates as part of Alliance for Positive Change (listed as 'Alliance Lower East Side Harm Reduction Center' in NYS directory, July 2026). NYS hours: Mon 9am-7pm, Tue-Sat 9am-5pm. Alliance HQ is 64 W 35th St."
+    "notes": "Formerly the Lower East Side Harm Reduction Center. Open Mon 9am-7pm, Tue-Sat 9am-5pm. Alliance's main office is at 64 W 35th St.",
+    "source_notes": "Listed as 'Alliance Lower East Side Harm Reduction Center' in NYS directory (July 2026), source of the hours."
   },
   {
     "name": "AIDS Center of Queens County (ACQC)",
@@ -178,7 +185,8 @@
     "verified_from": "https://www.acqc.org",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "Website lists sites at 91-30 Van Wyck Expwy (Richmond Hill-Jamaica), 62-07 Woodside Ave, and 105-20 Rockaway Beach Blvd. NYS directory (July 2026) lists SSP main site as 147-23 Archer Ave, Jamaica (van, Mon & Thu 11am-3pm) with SSP phone 917-670-5687, and a 24/7 vending machine at 1600 Central Ave, Far Rockaway. Addresses differ between sources; confirm."
+    "notes": "Sites at 91-30 Van Wyck Expwy (Richmond Hill-Jamaica), 62-07 Woodside Ave, and 105-20 Rockaway Beach Blvd. Syringe van at 147-23 Archer Ave, Jamaica, Mon and Thu 11am-3pm (917-670-5687). 24/7 vending machine at 1600 Central Ave, Far Rockaway. Call to confirm which site to visit.",
+    "source_notes": "Website lists the three sites; NYS directory (July 2026) lists SSP main site as 147-23 Archer Ave with SSP phone 917-670-5687. Addresses differ between sources."
   },
   {
     "name": "Community Health Action of Staten Island (CHASI) – Harm Reduction Hub",
@@ -201,7 +209,8 @@
     "verified_from": "https://chasiny.org/locations/",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "Hub open Mon-Fri 9am-5pm. Next Step Resource & Recovery Center at 56 Bay St (1st fl) is listed by NYS as a 24/7 SSP site. The 2022 NYC guide phone (718-808-1815) differs from the current main number."
+    "notes": "Hub open Mon-Fri 9am-5pm. Syringe services 24/7 at the Next Step Resource & Recovery Center, 56 Bay St, 1st floor.",
+    "source_notes": "Next Step listed by NYS as a 24/7 SSP site. The 2022 NYC guide phone (718-808-1815) differs from the current main number."
   },
   {
     "name": "Harlem United – Syringe Services",
@@ -224,7 +233,8 @@
     "verified_from": "https://health.ny.gov/diseases/aids/consumers/prevention/needles_syringes/docs/sep_hours_sites.pdf",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "NYS hours: Mon-Fri 9:30am-3pm; Bronx van on Third Ave between E Tremont Ave & Cross-Bronx Expwy Mon/Thu/Fri. Main org line 844-464-2735; HQ 306 Malcolm X Blvd."
+    "notes": "Open Mon-Fri 9:30am-3pm. Bronx van on Third Ave between E Tremont Ave and the Cross-Bronx Expwy, Mon, Thu and Fri. Main line 844-464-2735; main office at 306 Malcolm X Blvd.",
+    "source_notes": "Hours from NYS directory."
   },
   {
     "name": "Housing Works Cylar House (Keith D. Cylar Community Health Center)",
@@ -248,7 +258,8 @@
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/drug-checking.page",
     "verified_on": "2026-10-12",
     "confidence": "high",
-    "notes": "Syringe exchange 24/7 per outreach worker feedback (Oct 2026). NYC drug checking on Tuesdays (646-773-3678). Clinic services keep daytime hours."
+    "notes": "Syringe exchange open 24/7. Free drug checking on Tuesdays (646-773-3678). Clinic services keep daytime hours.",
+    "source_notes": "24/7 syringe exchange per outreach worker feedback (Oct 2026)."
   },
   {
     "name": "Positive Health Project (Housing Works) – Ginny Shubert Center for Harm Reduction",
@@ -272,7 +283,8 @@
     "verified_from": "https://www.housingworks.org/locations/the-ginny-shubert-center-for-harm-reduction",
     "verified_on": "2026-10-12",
     "confidence": "high",
-    "notes": "Syringe exchange 24/7 per outreach worker feedback (Oct 2026). Counseling and testing keep daytime hours; call to confirm."
+    "notes": "Syringe exchange open 24/7. Counseling and testing keep daytime hours; call to confirm.",
+    "source_notes": "24/7 syringe exchange per outreach worker feedback (Oct 2026)."
   },
   {
     "name": "Bellevue Hospital – Street Health Outreach",
@@ -292,7 +304,8 @@
     "verified_from": "https://health.ny.gov/diseases/aids/consumers/prevention/needles_syringes/docs/sep_hours_sites.pdf",
     "verified_on": "2026-10-07",
     "confidence": "medium",
-    "notes": "Only confirmed via NYS SSP directory (Mon-Fri 9am-5pm); no dedicated program webpage found."
+    "notes": "Mon-Fri 9am-5pm. Call ahead to confirm.",
+    "source_notes": "Only confirmed via NYS SSP directory; no dedicated program webpage found."
   },
   {
     "name": "EXPONENTS – Syringe Services Van",
@@ -315,7 +328,8 @@
     "verified_from": "https://health.ny.gov/diseases/aids/consumers/prevention/needles_syringes/docs/sep_hours_sites.pdf",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "NYS: Bed-Stuy van Mon 5-10pm, Tue & Thu 12-5pm. Org HQ: 17 Battery Place, 8th Fl, New York, NY 10004."
+    "notes": "Bed-Stuy van Mon 5-10pm, Tue and Thu 12-5pm. Main office: 17 Battery Place, 8th Fl, New York, NY 10004.",
+    "source_notes": "Van schedule from NYS directory."
   },
   {
     "name": "OnPoint NYC – East Harlem",
@@ -344,7 +358,8 @@
     "verified_from": "https://onpointnyc.org",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "One of two sanctioned OPCs in the US/NYC. Hours vary by source (NYC DOHMH, NYS, and OnPoint site differ); confirm before printing. Drug checking Tuesdays."
+    "notes": "One of the first two sanctioned overdose prevention centers in the US. Hours change, so call ahead. Free drug checking on Tuesdays.",
+    "source_notes": "Hours vary by source (NYC DOHMH, NYS, and OnPoint site differ); confirm before printing."
   },
   {
     "name": "OnPoint NYC – Washington Heights",
@@ -373,7 +388,8 @@
     "verified_from": "https://onpointnyc.org",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "Formerly Washington Heights CORNER Project, which merged with NY Harm Reduction Educators in 2022 to form OnPoint NYC (onpointnyc.org/history). 2022 NYC guide phone 212-923-7600 is outdated. Drug checking Fridays."
+    "notes": "Formerly Washington Heights CORNER Project. Free drug checking on Fridays.",
+    "source_notes": "CORNER Project merged with NY Harm Reduction Educators in 2022 to form OnPoint NYC (onpointnyc.org/history). 2022 NYC guide phone 212-923-7600 is outdated."
   },
   {
     "name": "Never Use Alone",
@@ -452,7 +468,8 @@
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/naloxone.page",
     "verified_on": "2026-10-07",
     "confidence": "medium",
-    "notes": "Confirmed via NYC DOHMH naloxone page; NYS N-CAP page URL returned 404 in this session."
+    "notes": null,
+    "source_notes": "Confirmed via NYC DOHMH naloxone page; NYS N-CAP page URL returned 404 when checked."
   },
   {
     "name": "Harm Reduction Delivered (NYS OASAS)",
@@ -515,7 +532,8 @@
     "verified_from": "https://nextdistro.org",
     "verified_on": "2026-10-07",
     "confidence": "medium",
-    "notes": "Has a New York page (nextdistro.org/newyork) but its scope was unclear; for NYC residents NYS Harm Reduction Delivered is the primary mail option."
+    "notes": "In NYC, NYS Harm Reduction Delivered is usually the better mail option.",
+    "source_notes": "Has a New York page (nextdistro.org/newyork) but its scope was unclear."
   },
   {
     "name": "DanceSafe",
@@ -537,7 +555,8 @@
     "verified_from": "https://dancesafe.org",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "Kits are sold, not free. No dedicated NYC chapter page confirmed."
+    "notes": "Kits are sold, not free.",
+    "source_notes": "No dedicated NYC chapter page confirmed."
   },
   {
     "name": "NYC Public Health Vending Machines",
@@ -775,7 +794,8 @@
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/alcohol-and-drug-use-services.page",
     "verified_on": "2026-10-07",
     "confidence": "medium",
-    "notes": "Linked from NYC DOHMH page; the site blocked direct fetch in this session."
+    "notes": null,
+    "source_notes": "Linked from NYC DOHMH page; the site blocked automated fetch when checked."
   },
   {
     "name": "NYC Health + Hospitals Virtual Buprenorphine Clinic",
@@ -817,7 +837,8 @@
     "verified_from": "https://www.mountsinai.org/care/primary-care/upper-east-side/ima/reach",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "Syringe services are in-house for REACH patients only (per NYS directory)."
+    "notes": "Syringe services are for REACH patients only.",
+    "source_notes": "Per NYS directory."
   },
   {
     "name": "VIP Community Services",
@@ -838,7 +859,8 @@
     "verified_from": "https://www.vipservices.org",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "Also listed as an SSP in the NYS directory ('please call')."
+    "notes": "Also offers syringe services; call for hours.",
+    "source_notes": "Listed as an SSP in the NYS directory ('please call')."
   },
   {
     "name": "NYC Health Dept Chelsea Sexual Health Clinic",
@@ -1081,7 +1103,8 @@
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/hepatitis-c.page",
     "verified_on": "2026-10-07",
     "confidence": "medium",
-    "notes": "Confirmed via NYC DOHMH hepatitis C page; NYS program page not fetched."
+    "notes": null,
+    "source_notes": "Confirmed via NYC DOHMH hepatitis C page; NYS program page not checked."
   },
   {
     "name": "Olivieri Center Drop-In",
@@ -1105,7 +1128,8 @@
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "verified_on": "2026-12-06",
     "confidence": "high",
-    "notes": "Between 7th and 8th Aves. Open 24/7 including holidays (NYC 311). Subway: A, C, E, 1, 2, 3 to 34 St-Penn Station. No phone listed; call 311."
+    "notes": "Between 7th and 8th Aves. Open 24/7 including holidays. Subway: A, C, E, 1, 2, 3 to 34 St-Penn Station. No phone listed; call 311.",
+    "source_notes": "Hours from NYC 311."
   },
   {
     "name": "The Living Room Drop-In Center",
@@ -1129,7 +1153,8 @@
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "verified_on": "2026-12-06",
     "confidence": "high",
-    "notes": "At Lafayette Ave. Open 24/7 including holidays (NYC 311). Subway: 6 to Hunts Point Av. No phone listed; call 311."
+    "notes": "At Lafayette Ave. Open 24/7 including holidays. Subway: 6 to Hunts Point Av. No phone listed; call 311.",
+    "source_notes": "Hours from NYC 311."
   },
   {
     "name": "The Gathering Place Drop-In Center",
@@ -1153,7 +1178,8 @@
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "verified_on": "2026-12-06",
     "confidence": "high",
-    "notes": "Between Sackman St and Jardine Pl. Open 24/7 including holidays (NYC 311). Subway: A to Broadway Junction. No phone listed; call 311."
+    "notes": "Between Sackman St and Jardine Pl. Open 24/7 including holidays. Subway: A to Broadway Junction. No phone listed; call 311.",
+    "source_notes": "Hours from NYC 311."
   },
   {
     "name": "Project Hospitality Drop-In Center",
@@ -1177,7 +1203,8 @@
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "verified_on": "2026-12-06",
     "confidence": "high",
-    "notes": "Between Wall St and Schuyler St, a short walk from the St. George ferry terminal. Open 24/7 including holidays (NYC 311). 311 now lists this address instead of 25 Central Ave. No phone listed; call 311."
+    "notes": "Between Wall St and Schuyler St, a short walk from the St. George ferry terminal. Open 24/7 including holidays. No phone listed; call 311.",
+    "source_notes": "Hours from NYC 311. 311 now lists this address instead of 25 Central Ave."
   },
   {
     "name": "Paul's Place Drop-In Center",
@@ -1201,7 +1228,8 @@
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "verified_on": "2026-12-06",
     "confidence": "high",
-    "notes": "Between 6th and 7th Aves. Open 24/7 including holidays (NYC 311). Subway: 1, 2, 3, F, L, M to 14 St/6 Av. No phone listed; call 311."
+    "notes": "Between 6th and 7th Aves. Open 24/7 including holidays. Subway: 1, 2, 3, F, L, M to 14 St/6 Av. No phone listed; call 311.",
+    "source_notes": "Hours from NYC 311."
   },
   {
     "name": "9th Avenue Drop-In Center",
@@ -1225,7 +1253,8 @@
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "verified_on": "2026-12-06",
     "confidence": "high",
-    "notes": "Between W 51st and W 52nd Sts. Open 24/7 including holidays (NYC 311). Subway: C, E to 50 St. No phone listed; call 311."
+    "notes": "Between W 51st and W 52nd Sts. Open 24/7 including holidays. Subway: C, E to 50 St. No phone listed; call 311.",
+    "source_notes": "Hours from NYC 311."
   },
   {
     "name": "Queens Drop-In Center (QDIC)",
@@ -1249,7 +1278,8 @@
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "verified_on": "2026-12-06",
     "confidence": "high",
-    "notes": "At 102nd St. Open 24/7 including holidays (NYC 311). Subway: A to Rockaway Blvd or J to 104 St. No phone listed; call 311."
+    "notes": "At 102nd St. Open 24/7 including holidays. Subway: A to Rockaway Blvd or J to 104 St. No phone listed; call 311.",
+    "source_notes": "Hours from NYC 311."
   },
   {
     "name": "Union Hall Drop-In Center",
@@ -1273,7 +1303,8 @@
     "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-02528",
     "verified_on": "2026-12-06",
     "confidence": "high",
-    "notes": "At Archer Ave. Open 24/7 including holidays (NYC 311). Subway: F to 179 St/Jamaica Center or E, J, Z to Jamaica Center-Parsons/Archer. No phone listed; call 311."
+    "notes": "At Archer Ave. Open 24/7 including holidays. Subway: F to 179 St/Jamaica Center or E, J, Z to Jamaica Center-Parsons/Archer. No phone listed; call 311.",
+    "source_notes": "Hours from NYC 311."
   },
   {
     "name": "NYC DHS Shelter Intake Centers",
@@ -1414,7 +1445,8 @@
     "verified_from": "https://www.nyc.gov/site/idnyc/card/how-to-apply.page",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "Cost not stated on fetched page (historically free). Walk-ins at select centers by day."
+    "notes": "Has been free; ask when you go. Some centers take walk-ins on certain days.",
+    "source_notes": "Cost not stated on the page when checked (historically free)."
   },
   {
     "name": "The Bronx Defenders",
@@ -1561,7 +1593,8 @@
     "verified_from": "https://www.aliforneycenter.org",
     "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "NYC DYCD (May 2026) lists the drop-in as open 24/7. The center's own site has also listed Mon-Fri 8am-8pm, Sat-Sun 10am-6pm; call to confirm."
+    "notes": "Drop-in may be open 24/7; other listings say Mon-Fri 8am-8pm, Sat-Sun 10am-6pm. Call to confirm.",
+    "source_notes": "NYC DYCD (May 2026) lists 24/7; the center's own site has listed the daytime hours."
   },
   {
     "name": "Covenant House New York",
@@ -1581,7 +1614,8 @@
     "verified_from": "https://ny.covenanthouse.org/about/about-us/journey-of-covenant-house/",
     "verified_on": "2026-10-07",
     "confidence": "medium",
-    "notes": "Main site rate-limited; address/phone from ny.covenanthouse.org footer via search. Age range not confirmed this session."
+    "notes": "Call to confirm age limits before going.",
+    "source_notes": "Main site rate-limited; address/phone from ny.covenanthouse.org footer via search. Age range not confirmed."
   },
   {
     "name": "Safe Horizon Streetwork Project",
@@ -1604,7 +1638,8 @@
     "verified_from": "https://www.safehorizon.org/programs/streetwork-project/",
     "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "Drop-ins: 209 W 125th St, 2nd Fl (Harlem) and 33 Essex St (LES) per NYS directory. NYC DYCD lists Streetwork Harlem at 209 W 125th St, 10am-6pm, closed Wednesdays, 212-695-2220. Ages 16-25."
+    "notes": "Ages 16-25. Drop-ins at 209 W 125th St, 2nd Fl (Harlem), open 10am-6pm, closed Wednesdays, 212-695-2220; and 33 Essex St (Lower East Side).",
+    "source_notes": "Drop-in addresses from NYS directory; Harlem hours and phone from NYC DYCD."
   },
   {
     "name": "The Door",
@@ -1628,7 +1663,8 @@
     "verified_from": "https://door.org",
     "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "Manhattan drop-in (555 Broome St): Mon-Fri 9am-6pm, Sat 10am-6pm, closed Sun, 646-690-8986. Bronx drop-in: 2999 Third Ave, Bronx, NY 10455, open 24/7, 646-230-1037. Hours and phones from NYC DYCD via ACCESS NYC."
+    "notes": "Manhattan drop-in (555 Broome St): Mon-Fri 9am-6pm, Sat 10am-6pm, closed Sun, 646-690-8986. Bronx drop-in: 2999 Third Ave, Bronx, NY 10455, open 24/7, 646-230-1037.",
+    "source_notes": "Hours and phones from NYC DYCD via ACCESS NYC."
   },
   {
     "name": "Hetrick-Martin Institute",
@@ -1732,7 +1768,8 @@
     "verified_from": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
     "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "Open 24/7 (NYC DYCD). Ages 14-24. Also DYCD Community Connect: 800-246-4646, Mon-Fri 9am-5pm."
+    "notes": "Open 24/7. Ages 14-24. Also DYCD Community Connect: 800-246-4646, Mon-Fri 9am-5pm.",
+    "source_notes": "Hours from NYC DYCD."
   },
   {
     "name": "Rising Ground Youth Drop-In Center (Jamaica)",
@@ -1752,7 +1789,8 @@
     "verified_from": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
     "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "Open 24/7 (NYC DYCD). Ages 14-24."
+    "notes": "Open 24/7. Ages 14-24.",
+    "source_notes": "Hours from NYC DYCD."
   },
   {
     "name": "Rising Ground Youth Drop-In Center (Far Rockaway)",
@@ -1772,7 +1810,8 @@
     "verified_from": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
     "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "Mon-Thu 12pm-8pm, Fri 11am-7pm, Sat 12pm-8pm, closed Sun (NYC DYCD). Ages 14-24."
+    "notes": "Mon-Thu 12pm-8pm, Fri 11am-7pm, Sat 12pm-8pm, closed Sun. Ages 14-24.",
+    "source_notes": "Hours from NYC DYCD."
   },
   {
     "name": "Project Hospitality Youth Drop-In Center",
@@ -1792,7 +1831,8 @@
     "verified_from": "https://access.nyc.gov/programs/runaway-and-homeless-youth-drop-in-centers/",
     "verified_on": "2026-12-02",
     "confidence": "high",
-    "notes": "Open 24/7 (NYC DYCD). Ages 14-24. Separate from Project Hospitality's adult drop-in at 150 Richmond Terrace."
+    "notes": "Open 24/7. Ages 14-24. Separate from Project Hospitality's adult drop-in at 150 Richmond Terrace.",
+    "source_notes": "Hours from NYC DYCD."
   },
   {
     "name": "National Harm Reduction Coalition",
@@ -1832,7 +1872,7 @@
     "verified_from": "https://harmreduction.org/our-work/action/nyc/",
     "verified_on": "2026-10-07",
     "confidence": "high",
-    "notes": "This appears to be what is sometimes called the NYC 'Harm Reduction Training Institute'."
+    "notes": "Sometimes called the NYC Harm Reduction Training Institute."
   },
   {
     "name": "New York State Harm Reduction Association (NYSHRA)",
@@ -2253,7 +2293,8 @@
     "verified_from": "https://www.dental.columbia.edu/michael-yuan-student-run-free-clinic-chhmp-dental; https://www.dental.columbia.edu/news/dental-students-providing-care-through-columbia-harlem-homeless-medical-partnership",
     "verified_on": "2026-12-06",
     "confidence": "medium",
-    "notes": "Clinic hours aren't posted. A 2023 Columbia article places it at St. Mary's Episcopal Church (521 W 126th St) on the 1st and 3rd Tuesday of the month; the phone is Columbia Dental's general line. Call to confirm before going."
+    "notes": "Hours aren't posted. It has met at St. Mary's Episcopal Church (521 W 126th St) on the 1st and 3rd Tuesday of the month. The phone is Columbia Dental's general line. Call to confirm before going.",
+    "source_notes": "Location from a 2023 Columbia article."
   },
   {
     "name": "Ryan Health",
