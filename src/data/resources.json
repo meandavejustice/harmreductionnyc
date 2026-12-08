@@ -89,16 +89,17 @@
       "housing"
     ],
     "verified_from": "https://www.afterhoursproject.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-08",
     "confidence": "high",
-    "notes": "Mon-Fri 9am-5pm at 1204 Broadway (Bed-Stuy), plus other Brooklyn sites.",
-    "source_notes": "Hours from NYS SSP directory."
+    "notes": "Mon-Fri 9am-5pm at 1204 Broadway (Bed-Stuy) and at the wellness center, 935 Broadway. Van stops: Williamsburg (S 3rd & Havemeyer Sts, Mon 9:30-11:30am; Kingsland Ave & Jackson St, Mon and Thu 12:30-2:30pm), Brownsville/East New York (Dumont & Snediker Aves, Tue and Fri 9:30-11:30am; Livonia & Georgia Aves, Tue and Fri 12:30-2:30pm), Carroll Gardens (Smith & W 9th Sts, Wed 9:30-11:30am), Sunset Park (58th St & 4th Ave, Wed 12:30-2:30pm), Bed-Stuy (Washington Ave & Fulton St, Thu 9:30-11:30am).",
+    "source_notes": "Sites and van schedule from the NYS DOH syringe program directory dated 2026-07-23 (re-read 2026-12-04)."
   },
   {
     "name": "Family Services Network of New York (FSNNY)",
     "category": "syringe-services",
     "boroughs": [
-      "Brooklyn"
+      "Brooklyn",
+      "Queens"
     ],
     "description": "Brooklyn syringe service program with multiple sites in Bushwick and East New York, including 24/7 access at some locations.",
     "url": "http://fsnny1.org",
@@ -107,13 +108,14 @@
     "services": [
       "syringes",
       "naloxone",
-      "24/7"
+      "24/7",
+      "mobile van"
     ],
     "verified_from": "https://health.ny.gov/diseases/aids/consumers/prevention/needles_syringes/docs/sep_hours_sites.pdf",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-08",
     "confidence": "medium",
-    "notes": "Also at 1721 Pitkin Ave (East New York). Call ahead to confirm hours.",
-    "source_notes": "Confirmed in NYS SSP directory (July 2026). Website certificate mismatch; confirm before printing."
+    "notes": "1420 Bushwick Ave: Mon, Tue, Wed and Fri 8am-4pm, Thu 10am-6pm. Storefront at 1721 Pitkin Ave (East New York) open 24/7. Van stops in East New York (Livonia Ave & Williams St, Mon-Wed 8am-12pm; Linden Blvd & Fountain Ave, Mon-Wed 1-4pm) and Queens (Foch Blvd & Long St, Tue-Thu 1-4pm; Sutphin Blvd & South Rd, Jamaica, Fri 8am-1pm). Syringe program line: 347-770-9911 ext. 6310.",
+    "source_notes": "Sites and hours from the NYS DOH syringe program directory dated 2026-07-23 (re-read 2026-12-04). Directory also lists a St. Albans storefront at 192-16 Linden Blvd labeled Brooklyn (it is in Queens); left out until confirmed. Website certificate mismatch."
   },
   {
     "name": "VOCAL-NY Harm Reduction Drop-In",
