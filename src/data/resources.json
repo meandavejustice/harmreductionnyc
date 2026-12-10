@@ -837,10 +837,10 @@
       "naloxone"
     ],
     "verified_from": "https://www.mountsinai.org/care/primary-care/upper-east-side/ima/reach",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-10",
     "confidence": "high",
-    "notes": "Syringe services are for REACH patients only.",
-    "source_notes": "Per NYS directory."
+    "notes": "Free naloxone kits and overdose response training for anyone, not just patients. Harm reduction support groups (in person and virtual) are open to people interested in becoming patients. Syringe services are for REACH patients only. Email REACH@mountsinai.org.",
+    "source_notes": "Program page checked Dec 2026; address and phone unchanged. Patient-only syringe access per NYS directory."
   },
   {
     "name": "VIP Community Services",
@@ -848,21 +848,21 @@
     "boroughs": [
       "Bronx"
     ],
-    "description": "Bronx-based provider of opioid treatment (methadone), outpatient and residential care, with 24/7 admissions.",
+    "description": "Bronx-based provider of opioid treatment (methadone), outpatient and residential care, with 24/7 phone admissions.",
     "url": "https://www.vipservices.org",
     "phone": "718-583-5150",
-    "address": null,
+    "address": "770 East 176th Street, 5th Floor, Bronx, NY 10460",
     "services": [
       "methadone",
       "treatment",
       "24/7",
       "syringes"
     ],
-    "verified_from": "https://www.vipservices.org",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://www.vipservices.org/admissions-and-screening/",
+    "verified_on": "2026-12-10",
     "confidence": "high",
-    "notes": "Also offers syringe services; call for hours.",
-    "source_notes": "Listed as an SSP in the NYS directory ('please call')."
+    "notes": "Admissions line 800-850-9900 answers 24/7. Walk in for screening and referrals at 770 E 176th St, 5th floor, Mon-Fri 8am-5pm (2 or 5 train to 174th St). Also offers syringe services; call for hours. General line 718-583-5150.",
+    "source_notes": "Admissions details from vipservices.org/admissions-and-screening/ (Dec 2026). OASAS location page (Nov 2026 copy) also lists 716 Fairmont Place for 5pm-8am and ZIP 10410 for 770 E 176th; VIP's own page names only 770 E 176th St, ZIP 10460, so Fairmont Place is left out. Listed as an SSP in the NYS directory ('please call')."
   },
   {
     "name": "NYC Health Dept Chelsea Sexual Health Clinic",
