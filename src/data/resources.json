@@ -670,9 +670,9 @@
       "trans"
     ],
     "verified_from": "https://translifeline.org/hotline/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-12",
     "confidence": "high",
-    "notes": "Not 24/7: Mon-Fri 1pm-9pm Eastern."
+    "notes": "Not 24/7: Mon-Fri 1pm-9pm Eastern. For Spanish, press 2. Phone only for now (no text or chat)."
   },
   {
     "name": "Crisis Text Line",
@@ -712,9 +712,9 @@
       "youth"
     ],
     "verified_from": "https://www.thetrevorproject.org/get-help/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-12",
     "confidence": "high",
-    "notes": "Text START to 678-678."
+    "notes": "24/7 by phone, text or online chat. Text START to 678-678. TTY: 866-803-3699."
   },
   {
     "name": "Safe Horizon Hotline",
@@ -733,9 +733,9 @@
       "sexual assault"
     ],
     "verified_from": "https://www.safehorizon.org/get-help/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-12",
     "confidence": "high",
-    "notes": null
+    "notes": "24/7 for anyone who has experienced domestic or intimate partner violence, crime, abuse or sexual assault. Online chat is also available. Interpreters in 25+ languages."
   },
   {
     "name": "NYC Anti-Violence Project (AVP) Hotline",
@@ -746,7 +746,7 @@
     "description": "Hotline, counseling, and legal help for LGBTQ+ and HIV-affected survivors of violence.",
     "url": "https://avp.org",
     "phone": "212-714-1141",
-    "address": null,
+    "address": "55 Exchange Place, Suite 404, New York, NY 10005",
     "services": [
       "LGBTQ+",
       "Spanish",
@@ -754,9 +754,10 @@
       "counseling"
     ],
     "verified_from": "https://avp.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-12",
     "confidence": "high",
-    "notes": "Not 24/7: Mon-Thu 10am-6pm, Fri 10am-2pm."
+    "notes": "Hotline is not 24/7: Mon-Thu 10am-6pm, Fri 10am-2pm, in English and Spanish. You can also report violence online. Walk-in hours at the office are Tue-Wed 12-4pm, but may be cancelled for weather or staffing.",
+    "source_notes": "Hours and walk-in from avp.org (Dec 2026). The same page also says the hotline is 'staffed 24/7', which conflicts with the posted hours from its Aug 2026 hours announcement; went with the posted hours."
   },
   {
     "name": "NYC 311",
