@@ -1016,9 +1016,9 @@
       "HIV"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-13",
     "confidence": "high",
-    "notes": null
+    "notes": "Start PEP as soon as possible, and no more than 72 hours after exposure. You can also get it at a clinic, emergency room or NYC Sexual Health Clinic."
   },
   {
     "name": "Callen-Lorde Community Health Center",
@@ -1042,9 +1042,10 @@
       "youth"
     ],
     "verified_from": "https://callen-lorde.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-13",
     "confidence": "high",
-    "notes": "Sites: 356 W 18th St (212-271-7200); 40 Flatbush Ave Ext, Brooklyn (718-215-1818); 3144 3rd Ave, Bronx (718-215-1800)."
+    "notes": "Sites: 356 W 18th St (212-271-7200); 40 Flatbush Ave Ext, 3rd Fl, Brooklyn (718-215-1818); 555 Bergen Ave, 4th Fl, Bronx (718-215-1800).",
+    "source_notes": "Bronx site moved from 3144 3rd Ave to 555 Bergen Ave per callen-lorde.org homepage banner (Dec 2026)."
   },
   {
     "name": "GMHC",
