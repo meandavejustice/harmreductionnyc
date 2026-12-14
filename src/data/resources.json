@@ -1447,10 +1447,10 @@
       "no address OK"
     ],
     "verified_from": "https://www.nyc.gov/site/idnyc/card/how-to-apply.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-14",
     "confidence": "high",
-    "notes": "Has been free; ask when you go. Some centers take walk-ins on certain days.",
-    "source_notes": "Cost not stated on the page when checked (historically free)."
+    "notes": "Walk-ins, first come first served: Mon 201 Bay St, 2nd Fl, Staten Island; Tue 2400 Fulton St, 5th Fl, Brooklyn (East New York); Wed 1910 Monterey Ave, 3rd Fl, Bronx; Thu 109 E 16th St, 1st Fl, Manhattan; Fri Queens Central Library, 89-11 Merrick Blvd. Other centers need an appointment (online or call 311); new slots open each Friday for the next week. Has been free; ask when you go.",
+    "source_notes": "Walk-in list from nyc.gov/site/idnyc/card/how-to-apply.page (Dec 2026). The same page's step 3 still says an appointment is required; went with the walk-in list, which the homepage banner also announces. Fee not stated on the pages."
   },
   {
     "name": "The Bronx Defenders",
