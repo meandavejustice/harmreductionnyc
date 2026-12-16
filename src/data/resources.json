@@ -1105,10 +1105,10 @@
       "uninsured"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/hepatitis-c.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-16",
     "confidence": "medium",
-    "notes": null,
-    "source_notes": "Confirmed via NYC DOHMH hepatitis C page; NYS program page not checked."
+    "notes": "For uninsured New Yorkers who qualify; covers hep C evaluation, treatment and monitoring. Get enrolled at Sun River Health (855-681-8700), Housing Works (646-624-9998) or Mount Sinai (646-951-1693). Call ahead to confirm hours.",
+    "source_notes": "Enrollment sites are those marked with the HepCAP symbol on the NYC hep C page."
   },
   {
     "name": "Olivieri Center Drop-In",
