@@ -2386,10 +2386,11 @@
       "no turn away",
       "winter"
     ],
-    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-03702",
-    "verified_on": "2026-12-06",
+    "verified_from": "https://www.nyc.gov/site/em/about/press-releases/2026113_pr_NYCEM-NYC-Activates-Code-Blue-Freezing-Wind-Chills.page",
+    "verified_on": "2026-12-18",
     "confidence": "high",
-    "notes": "Call 311 to send outreach to someone out in the cold, or 911 if they need medical help. Warming site locations are posted on the 311 page by borough when they open."
+    "notes": "During Code Blue, anyone who walks into a DHS shelter, Safe Haven or drop-in center is let in without the usual intake steps. Some public hospitals (recently Bellevue, Elmhurst and Harlem) open overnight warming centers, 4pm-8am, with food and social workers. Any hospital emergency room will let you in out of the cold. Find open warming sites at on.nyc.gov/warm, or text NOTIFYNYC to 692-692 for alerts. Call 311 to send outreach to someone outside, or 911 if they seem confused, very cold or in danger.",
+    "source_notes": "Intake rule, hospital warming centers, ER access, warming map and alerts from the NYCEM Code Blue release of Nov 13, 2026. The Nov 9, 2026 mayoral release says DOHMH will extend hours at four syringe service programs overnight during Code Blue, but names none, so they aren't listed."
   },
   {
     "name": "New York Cares Coat Drive – Walk-In Coat Sites",
