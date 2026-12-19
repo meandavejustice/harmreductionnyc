@@ -269,24 +269,25 @@
     "boroughs": [
       "Manhattan"
     ],
-    "description": "Midtown harm reduction program on W 37th St with 24/7 syringe exchange, overdose prevention, HIV/HCV testing, counseling and meth harm reduction (ReCharge).",
+    "description": "Midtown harm reduction program on W 37th St with syringe exchange, a drop-in space with showers, overdose prevention, HIV/HCV testing, counseling and meth harm reduction (ReCharge). No insurance required.",
     "url": "https://www.housingworks.org/locations/positive-health-project",
     "phone": "212-465-8304",
-    "address": "301 West 37th Street, New York, NY",
+    "address": "301 West 37th Street, New York, NY 10018",
     "services": [
-      "24/7",
       "syringes",
       "naloxone",
       "HIV testing",
       "HCV",
       "case management",
-      "stimulant harm reduction"
+      "stimulant harm reduction",
+      "showers",
+      "drop-in"
     ],
-    "verified_from": "https://www.housingworks.org/locations/the-ginny-shubert-center-for-harm-reduction",
-    "verified_on": "2026-10-12",
+    "verified_from": "https://healthcare.housingworks.org/locations/ginny-shubert",
+    "verified_on": "2026-12-19",
     "confidence": "high",
-    "notes": "Syringe exchange open 24/7. Counseling and testing keep daytime hours; call to confirm.",
-    "source_notes": "24/7 syringe exchange per outreach worker feedback (Oct 2026)."
+    "notes": "Drop-in and syringe services (2nd floor): Mon-Fri 9am-8pm, Sat 10am-6pm, closed Sunday. Outreach workers have reported after-hours syringe access, so call 212-465-8304 to check before going late. A, C or E to 34 St-Penn Station.",
+    "source_notes": "Posted hours from healthcare.housingworks.org/locations/ginny-shubert (Dec 2026); the page does not say 24/7. Earlier entry said 24/7 syringe exchange per outreach worker feedback (Oct 2026), so that is kept as a call-to-check note rather than dropped."
   },
   {
     "name": "Bellevue Hospital – Street Health Outreach",
