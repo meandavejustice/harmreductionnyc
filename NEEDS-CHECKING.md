@@ -7,7 +7,7 @@ Researched 2026-10-07. Main source: NYS DOH syringe program directory dated 2026
 - **BOOM!Health**: 718-295-2666 (its site) vs 718-292-7718 (state directory). Site number is listed.
 - **AIDS Center of Queens County**: site and state directory disagree on addresses, so address is blank.
 - **Positive Health Project** (now under Housing Works, 301 W 37th St): floor and hours differ by source.
-- **OnPoint NYC**: hours differ between city, state and OnPoint's own site, so no hours are listed.
+- **OnPoint NYC**: now lists drop-in hours from OnPoint's own site (Dec 2026). OPC-specific hours aren't published anywhere, so ask staff.
 - **Ali Forney Center**: calls its drop-in 24/7 (NYC DYCD agrees as of May 2026) but its site has listed limited hours.
 
 ## Couldn't confirm on the org's own site (marked `medium`)

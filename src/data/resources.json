@@ -358,11 +358,11 @@
       "case management",
       "wound care"
     ],
-    "verified_from": "https://onpointnyc.org",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://onpointnyc.org/overdose-prevention-centers/",
+    "verified_on": "2026-12-20",
     "confidence": "high",
-    "notes": "One of the first two sanctioned overdose prevention centers in the US. Hours change, so call ahead. Free drug checking on Tuesdays.",
-    "source_notes": "Hours vary by source (NYC DOHMH, NYS, and OnPoint site differ); confirm before printing."
+    "notes": "One of the first two sanctioned overdose prevention centers in the US. Drop-in center hours: Mon-Fri 7:30am-11pm, weekends 10:30am-6pm. Free drug checking on Tuesdays.",
+    "source_notes": "Drop-in hours from onpointnyc.org/overdose-prevention-centers/ and /contact-us/ (Dec 2026), which match the NYS directory's Mon-Fri 7:30am-11pm. OnPoint doesn't post separate OPC hours. The older DOHMH listing (Mon-Fri 9am-8pm) is out of date."
   },
   {
     "name": "OnPoint NYC – Washington Heights",
@@ -388,11 +388,11 @@
       "Spanish",
       "wound care"
     ],
-    "verified_from": "https://onpointnyc.org",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://onpointnyc.org/overdose-prevention-centers/",
+    "verified_on": "2026-12-20",
     "confidence": "high",
-    "notes": "Formerly Washington Heights CORNER Project. Free drug checking on Fridays.",
-    "source_notes": "CORNER Project merged with NY Harm Reduction Educators in 2022 to form OnPoint NYC (onpointnyc.org/history). 2022 NYC guide phone 212-923-7600 is outdated."
+    "notes": "Formerly Washington Heights CORNER Project. Drop-in center hours: Mon-Fri 7:30am-11pm, weekends 9am-4:30pm. Free drug checking on Fridays.",
+    "source_notes": "CORNER Project merged with NY Harm Reduction Educators in 2022 to form OnPoint NYC (onpointnyc.org/history). 2022 NYC guide phone 212-923-7600 is outdated. Drop-in hours from onpointnyc.org/overdose-prevention-centers/ (Dec 2026)."
   },
   {
     "name": "Never Use Alone",
