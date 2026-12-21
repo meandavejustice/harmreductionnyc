@@ -1617,9 +1617,9 @@
       "housing"
     ],
     "verified_from": "https://ny.covenanthouse.org/about/about-us/journey-of-covenant-house/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-21",
     "confidence": "medium",
-    "notes": "Call to confirm age limits before going.",
+    "notes": "Open 24 hours a day, 7 days a week; if you need shelter now, go to 460 W 41st St. Call to confirm age limits before going. Health center: 212-613-0315.",
     "source_notes": "Main site rate-limited; address/phone from ny.covenanthouse.org footer via search. Age range not confirmed."
   },
   {
@@ -1680,17 +1680,19 @@
     "description": "Free affirming services for LGBTQIA+ young people, including mental health care, drop-in and crisis support.",
     "url": "https://hmi.org",
     "phone": "212-674-2400",
-    "address": null,
+    "address": "2 Astor Place, New York, NY 10003",
     "services": [
       "LGBTQ+",
       "youth",
       "mental health",
-      "drop-in"
+      "drop-in",
+      "showers"
     ],
-    "verified_from": "https://hmi.org",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://hmi.org/youth/youth-services/",
+    "verified_on": "2026-12-21",
     "confidence": "high",
-    "notes": null
+    "notes": "For LGBTQIA+ young people ages 13-24, regardless of insurance or immigration status. Youth services Mon-Fri 3:30-7:30pm (closed the first Thursday of each month). Pantry, showers (3:30-6:30pm, two slots a day) and laundry (3:30-5pm): sign up first come, first served at the front desk or by calling between 3:30 and 7:30pm.",
+    "source_notes": "Hours from hmi.org/youth/youth-services/ (Oct 2026 copy); contact page lists office hours 10am-8pm, which are staff hours, not youth services."
   },
   {
     "name": "Destination Tomorrow",
@@ -1709,9 +1711,9 @@
       "youth"
     ],
     "verified_from": "https://destinationtomorrow.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-21",
     "confidence": "high",
-    "notes": "Walk-in Mon-Fri 10am-6pm."
+    "notes": "Walk-in Mon-Fri 10am-6pm; last client taken at 5pm."
   },
   {
     "name": "Red Canary Song",
