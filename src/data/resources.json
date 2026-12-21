@@ -269,24 +269,25 @@
     "boroughs": [
       "Manhattan"
     ],
-    "description": "Midtown harm reduction program on W 37th St with 24/7 syringe exchange, overdose prevention, HIV/HCV testing, counseling and meth harm reduction (ReCharge).",
+    "description": "Midtown harm reduction program on W 37th St with syringe exchange, a drop-in space with showers, overdose prevention, HIV/HCV testing, counseling and meth harm reduction (ReCharge). No insurance required.",
     "url": "https://www.housingworks.org/locations/positive-health-project",
     "phone": "212-465-8304",
-    "address": "301 West 37th Street, New York, NY",
+    "address": "301 West 37th Street, New York, NY 10018",
     "services": [
-      "24/7",
       "syringes",
       "naloxone",
       "HIV testing",
       "HCV",
       "case management",
-      "stimulant harm reduction"
+      "stimulant harm reduction",
+      "showers",
+      "drop-in"
     ],
-    "verified_from": "https://www.housingworks.org/locations/the-ginny-shubert-center-for-harm-reduction",
-    "verified_on": "2026-10-12",
+    "verified_from": "https://healthcare.housingworks.org/locations/ginny-shubert",
+    "verified_on": "2026-12-19",
     "confidence": "high",
-    "notes": "Syringe exchange open 24/7. Counseling and testing keep daytime hours; call to confirm.",
-    "source_notes": "24/7 syringe exchange per outreach worker feedback (Oct 2026)."
+    "notes": "Drop-in and syringe services (2nd floor): Mon-Fri 9am-8pm, Sat 10am-6pm, closed Sunday. Outreach workers have reported after-hours syringe access, so call 212-465-8304 to check before going late. A, C or E to 34 St-Penn Station.",
+    "source_notes": "Posted hours from healthcare.housingworks.org/locations/ginny-shubert (Dec 2026); the page does not say 24/7. Earlier entry said 24/7 syringe exchange per outreach worker feedback (Oct 2026), so that is kept as a call-to-check note rather than dropped."
   },
   {
     "name": "Bellevue Hospital – Street Health Outreach",
@@ -357,11 +358,11 @@
       "case management",
       "wound care"
     ],
-    "verified_from": "https://onpointnyc.org",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://onpointnyc.org/overdose-prevention-centers/",
+    "verified_on": "2026-12-20",
     "confidence": "high",
-    "notes": "One of the first two sanctioned overdose prevention centers in the US. Hours change, so call ahead. Free drug checking on Tuesdays.",
-    "source_notes": "Hours vary by source (NYC DOHMH, NYS, and OnPoint site differ); confirm before printing."
+    "notes": "One of the first two sanctioned overdose prevention centers in the US. Drop-in center hours: Mon-Fri 7:30am-11pm, weekends 10:30am-6pm. Free drug checking on Tuesdays.",
+    "source_notes": "Drop-in hours from onpointnyc.org/overdose-prevention-centers/ and /contact-us/ (Dec 2026), which match the NYS directory's Mon-Fri 7:30am-11pm. OnPoint doesn't post separate OPC hours. The older DOHMH listing (Mon-Fri 9am-8pm) is out of date."
   },
   {
     "name": "OnPoint NYC – Washington Heights",
@@ -387,11 +388,11 @@
       "Spanish",
       "wound care"
     ],
-    "verified_from": "https://onpointnyc.org",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://onpointnyc.org/overdose-prevention-centers/",
+    "verified_on": "2026-12-20",
     "confidence": "high",
-    "notes": "Formerly Washington Heights CORNER Project. Free drug checking on Fridays.",
-    "source_notes": "CORNER Project merged with NY Harm Reduction Educators in 2022 to form OnPoint NYC (onpointnyc.org/history). 2022 NYC guide phone 212-923-7600 is outdated."
+    "notes": "Formerly Washington Heights CORNER Project. Drop-in center hours: Mon-Fri 7:30am-11pm, weekends 9am-4:30pm. Free drug checking on Fridays.",
+    "source_notes": "CORNER Project merged with NY Harm Reduction Educators in 2022 to form OnPoint NYC (onpointnyc.org/history). 2022 NYC guide phone 212-923-7600 is outdated. Drop-in hours from onpointnyc.org/overdose-prevention-centers/ (Dec 2026)."
   },
   {
     "name": "Never Use Alone",
@@ -670,9 +671,9 @@
       "trans"
     ],
     "verified_from": "https://translifeline.org/hotline/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-12",
     "confidence": "high",
-    "notes": "Not 24/7: Mon-Fri 1pm-9pm Eastern."
+    "notes": "Not 24/7: Mon-Fri 1pm-9pm Eastern. For Spanish, press 2. Phone only for now (no text or chat)."
   },
   {
     "name": "Crisis Text Line",
@@ -712,9 +713,9 @@
       "youth"
     ],
     "verified_from": "https://www.thetrevorproject.org/get-help/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-12",
     "confidence": "high",
-    "notes": "Text START to 678-678."
+    "notes": "24/7 by phone, text or online chat. Text START to 678-678. TTY: 866-803-3699."
   },
   {
     "name": "Safe Horizon Hotline",
@@ -733,9 +734,9 @@
       "sexual assault"
     ],
     "verified_from": "https://www.safehorizon.org/get-help/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-12",
     "confidence": "high",
-    "notes": null
+    "notes": "24/7 for anyone who has experienced domestic or intimate partner violence, crime, abuse or sexual assault. Online chat is also available. Interpreters in 25+ languages."
   },
   {
     "name": "NYC Anti-Violence Project (AVP) Hotline",
@@ -746,7 +747,7 @@
     "description": "Hotline, counseling, and legal help for LGBTQ+ and HIV-affected survivors of violence.",
     "url": "https://avp.org",
     "phone": "212-714-1141",
-    "address": null,
+    "address": "55 Exchange Place, Suite 404, New York, NY 10005",
     "services": [
       "LGBTQ+",
       "Spanish",
@@ -754,9 +755,10 @@
       "counseling"
     ],
     "verified_from": "https://avp.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-12",
     "confidence": "high",
-    "notes": "Not 24/7: Mon-Thu 10am-6pm, Fri 10am-2pm."
+    "notes": "Hotline is not 24/7: Mon-Thu 10am-6pm, Fri 10am-2pm, in English and Spanish. You can also report violence online. Walk-in hours at the office are Tue-Wed 12-4pm, but may be cancelled for weather or staffing.",
+    "source_notes": "Hours and walk-in from avp.org (Dec 2026). The same page also says the hotline is 'staffed 24/7', which conflicts with the posted hours from its Aug 2026 hours announcement; went with the posted hours."
   },
   {
     "name": "NYC 311",
@@ -1015,9 +1017,9 @@
       "HIV"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/services/sexual-health-clinics.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-13",
     "confidence": "high",
-    "notes": null
+    "notes": "Start PEP as soon as possible, and no more than 72 hours after exposure. You can also get it at a clinic, emergency room or NYC Sexual Health Clinic."
   },
   {
     "name": "Callen-Lorde Community Health Center",
@@ -1041,9 +1043,10 @@
       "youth"
     ],
     "verified_from": "https://callen-lorde.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-13",
     "confidence": "high",
-    "notes": "Sites: 356 W 18th St (212-271-7200); 40 Flatbush Ave Ext, Brooklyn (718-215-1818); 3144 3rd Ave, Bronx (718-215-1800)."
+    "notes": "Sites: 356 W 18th St (212-271-7200); 40 Flatbush Ave Ext, 3rd Fl, Brooklyn (718-215-1818); 555 Bergen Ave, 4th Fl, Bronx (718-215-1800).",
+    "source_notes": "Bronx site moved from 3144 3rd Ave to 555 Bergen Ave per callen-lorde.org homepage banner (Dec 2026)."
   },
   {
     "name": "GMHC",
@@ -1103,10 +1106,10 @@
       "uninsured"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/hepatitis-c.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-16",
     "confidence": "medium",
-    "notes": null,
-    "source_notes": "Confirmed via NYC DOHMH hepatitis C page; NYS program page not checked."
+    "notes": "For uninsured New Yorkers who qualify; covers hep C evaluation, treatment and monitoring. Get enrolled at Sun River Health (855-681-8700), Housing Works (646-624-9998) or Mount Sinai (646-951-1693). Call ahead to confirm hours.",
+    "source_notes": "Enrollment sites are those marked with the HepCAP symbol on the NYC hep C page."
   },
   {
     "name": "Olivieri Center Drop-In",
@@ -1445,10 +1448,10 @@
       "no address OK"
     ],
     "verified_from": "https://www.nyc.gov/site/idnyc/card/how-to-apply.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-14",
     "confidence": "high",
-    "notes": "Has been free; ask when you go. Some centers take walk-ins on certain days.",
-    "source_notes": "Cost not stated on the page when checked (historically free)."
+    "notes": "Walk-ins, first come first served: Mon 201 Bay St, 2nd Fl, Staten Island; Tue 2400 Fulton St, 5th Fl, Brooklyn (East New York); Wed 1910 Monterey Ave, 3rd Fl, Bronx; Thu 109 E 16th St, 1st Fl, Manhattan; Fri Queens Central Library, 89-11 Merrick Blvd. Other centers need an appointment (online or call 311); new slots open each Friday for the next week. Has been free; ask when you go.",
+    "source_notes": "Walk-in list from nyc.gov/site/idnyc/card/how-to-apply.page (Dec 2026). The same page's step 3 still says an appointment is required; went with the walk-in list, which the homepage banner also announces. Fee not stated on the pages."
   },
   {
     "name": "The Bronx Defenders",
@@ -1614,9 +1617,9 @@
       "housing"
     ],
     "verified_from": "https://ny.covenanthouse.org/about/about-us/journey-of-covenant-house/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-21",
     "confidence": "medium",
-    "notes": "Call to confirm age limits before going.",
+    "notes": "Open 24 hours a day, 7 days a week; if you need shelter now, go to 460 W 41st St. Call to confirm age limits before going. Health center: 212-613-0315.",
     "source_notes": "Main site rate-limited; address/phone from ny.covenanthouse.org footer via search. Age range not confirmed."
   },
   {
@@ -1677,17 +1680,19 @@
     "description": "Free affirming services for LGBTQIA+ young people, including mental health care, drop-in and crisis support.",
     "url": "https://hmi.org",
     "phone": "212-674-2400",
-    "address": null,
+    "address": "2 Astor Place, New York, NY 10003",
     "services": [
       "LGBTQ+",
       "youth",
       "mental health",
-      "drop-in"
+      "drop-in",
+      "showers"
     ],
-    "verified_from": "https://hmi.org",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://hmi.org/youth/youth-services/",
+    "verified_on": "2026-12-21",
     "confidence": "high",
-    "notes": null
+    "notes": "For LGBTQIA+ young people ages 13-24, regardless of insurance or immigration status. Youth services Mon-Fri 3:30-7:30pm (closed the first Thursday of each month). Pantry, showers (3:30-6:30pm, two slots a day) and laundry (3:30-5pm): sign up first come, first served at the front desk or by calling between 3:30 and 7:30pm.",
+    "source_notes": "Hours from hmi.org/youth/youth-services/ (Oct 2026 copy); contact page lists office hours 10am-8pm, which are staff hours, not youth services."
   },
   {
     "name": "Destination Tomorrow",
@@ -1706,9 +1711,9 @@
       "youth"
     ],
     "verified_from": "https://destinationtomorrow.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-21",
     "confidence": "high",
-    "notes": "Walk-in Mon-Fri 10am-6pm."
+    "notes": "Walk-in Mon-Fri 10am-6pm; last client taken at 5pm."
   },
   {
     "name": "Red Canary Song",
@@ -2384,10 +2389,11 @@
       "no turn away",
       "winter"
     ],
-    "verified_from": "https://portal.311.nyc.gov/article/?kanumber=KA-03702",
-    "verified_on": "2026-12-06",
+    "verified_from": "https://www.nyc.gov/site/em/about/press-releases/2026113_pr_NYCEM-NYC-Activates-Code-Blue-Freezing-Wind-Chills.page",
+    "verified_on": "2026-12-18",
     "confidence": "high",
-    "notes": "Call 311 to send outreach to someone out in the cold, or 911 if they need medical help. Warming site locations are posted on the 311 page by borough when they open."
+    "notes": "During Code Blue, anyone who walks into a DHS shelter, Safe Haven or drop-in center is let in without the usual intake steps. Some public hospitals (recently Bellevue, Elmhurst and Harlem) open overnight warming centers, 4pm-8am, with food and social workers. Any hospital emergency room will let you in out of the cold. Find open warming sites at on.nyc.gov/warm, or text NOTIFYNYC to 692-692 for alerts. Call 311 to send outreach to someone outside, or 911 if they seem confused, very cold or in danger.",
+    "source_notes": "Intake rule, hospital warming centers, ER access, warming map and alerts from the NYCEM Code Blue release of Nov 13, 2026. The Nov 9, 2026 mayoral release says DOHMH will extend hours at four syringe service programs overnight during Code Blue, but names none, so they aren't listed."
   },
   {
     "name": "New York Cares Coat Drive – Walk-In Coat Sites",
