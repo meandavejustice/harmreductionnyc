@@ -450,9 +450,9 @@
       "mail-based"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/naloxone.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-22",
     "confidence": "high",
-    "notes": "Contact: naloxone@health.nyc.gov"
+    "notes": "One-hour Zoom trainings run several times a month, including in Spanish; register on the city page. You can get a kit by mail after the training. Questions: naloxone@health.nyc.gov."
   },
   {
     "name": "NYS Naloxone Co-payment Assistance Program (N-CAP)",
@@ -469,10 +469,10 @@
       "pharmacy"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/naloxone.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-22",
     "confidence": "medium",
-    "notes": null,
-    "source_notes": "Confirmed via NYC DOHMH naloxone page; NYS N-CAP page URL returned 404 when checked."
+    "notes": "Ask your pharmacist about N-CAP when you request naloxone. You don't need a prescription: any NYS pharmacy can dispense it, and it's sold over the counter (two 4 mg doses average under $50). Some pharmacies give free kits; just walk in and ask.",
+    "source_notes": "The NYS opioid overdose page no longer mentions N-CAP; the $40 cap and pharmacy details are from the NYC naloxone page (Dec 2026)."
   },
   {
     "name": "Harm Reduction Delivered (NYS OASAS)",
