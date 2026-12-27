@@ -136,11 +136,11 @@
       "24/7",
       "advocacy"
     ],
-    "verified_from": "https://www.vocal-ny.org/company/",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://vocal-ny.org/service/drop-in-center/",
+    "verified_on": "2026-12-27",
     "confidence": "high",
-    "notes": "Drop-in Mon-Fri 10:30am-5:30pm. The 24/7 vending machine at 2640 Pitkin Ave, Brooklyn, is out of service for now. Van in Coney Island and Brighton Beach on Thursdays. Free drug checking on Wednesdays.",
-    "source_notes": "Hours from NYS directory. NYC Health Dept listed the vending machine as temporarily out of service as of 2026-11-29."
+    "notes": "Drop-in Mon-Fri 11am-5pm, for people enrolled in VOCAL's syringe program (you can enroll there). Showers, laundry, clothing, food pantry, computers and support groups. The 24/7 vending machine at 2640 Pitkin Ave, Brooklyn, is out of service for now. Van in Coney Island and Brighton Beach on Thursdays. Free drug checking on Wednesdays.",
+    "source_notes": "Hours from NYS directory. NYC Health Dept listed the vending machine as temporarily out of service as of 2026-11-29. Drop-in hours and services from vocal-ny.org/service/drop-in-center/ (Dec 2026); earlier listing had 10:30am-5:30pm. Vending machine and van status not on VOCAL's site, carried over."
   },
   {
     "name": "Alliance for Positive Change – Lower East Side Harm Reduction Center",
@@ -185,9 +185,9 @@
       "HIV testing"
     ],
     "verified_from": "https://www.acqc.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-27",
     "confidence": "high",
-    "notes": "Sites at 91-30 Van Wyck Expwy (Richmond Hill-Jamaica), 62-07 Woodside Ave, and 105-20 Rockaway Beach Blvd. Syringe van at 147-23 Archer Ave, Jamaica, Mon and Thu 11am-3pm (917-670-5687). 24/7 vending machine at 1600 Central Ave, Far Rockaway. Call to confirm which site to visit.",
+    "notes": "Sites: 91-30 Van Wyck Expwy, Richmond Hill (718-896-2500); 62-07 Woodside Ave, Woodside, with a drop-in center for homeless youth (718-472-9400); 105-20 Rockaway Beach Blvd, 2nd Fl, Rockaway Park (718-868-8645). Syringe van at 147-23 Archer Ave, Jamaica, Mon and Thu 11am-3pm (917-670-5687). 24/7 vending machine at 1600 Central Ave, Far Rockaway. Call to confirm which site to visit.",
     "source_notes": "Website lists the three sites; NYS directory (July 2026) lists SSP main site as 147-23 Archer Ave with SSP phone 917-670-5687. Addresses differ between sources."
   },
   {
