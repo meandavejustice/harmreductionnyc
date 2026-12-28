@@ -199,7 +199,7 @@
     "description": "Staten Island's harm reduction hub offering syringe services, naloxone, and health and recovery support, with a 24/7 recovery center.",
     "url": "https://chasiny.org",
     "phone": "718-808-1300",
-    "address": "166 Port Richmond Avenue, Staten Island, NY 10302",
+    "address": "56 Bay Street, 2nd Floor, Staten Island, NY 10301",
     "services": [
       "syringes",
       "naloxone",
@@ -209,10 +209,10 @@
       "recovery"
     ],
     "verified_from": "https://chasiny.org/locations/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-28",
     "confidence": "high",
-    "notes": "Hub open Mon-Fri 9am-5pm. Syringe services 24/7 at the Next Step Resource & Recovery Center, 56 Bay St, 1st floor.",
-    "source_notes": "Next Step listed by NYS as a 24/7 SSP site. The 2022 NYC guide phone (718-808-1815) differs from the current main number."
+    "notes": "Harm Reduction Health Hub (2nd floor) open Mon-Fri 9am-5pm. Check in at the 1st-floor reception (Next Step Resource & Recovery Center), which is open 24/7, including for syringe services.",
+    "source_notes": "Next Step listed by NYS as a 24/7 SSP site. The 2022 NYC guide phone (718-808-1815) differs from the current main number. Hub address and hours from chasiny.org/locations/ (Dec 2026); the earlier address, 166 Port Richmond Ave, isn't on CHASI's site. Next Step is listed there as 24/7; 24/7 syringe access at 56 Bay St is from the NYS SSP directory (July 2026)."
   },
   {
     "name": "Harlem United – Syringe Services",
