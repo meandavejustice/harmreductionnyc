@@ -2161,10 +2161,10 @@
       "Manhattan"
     ],
     "phone": "332-243-1600",
-    "address": "45 Rivington Street, New York, NY",
-    "verified_on": "2026-10-12",
+    "address": "45 Rivington Street, New York, NY 10002",
+    "verified_on": "2026-12-29",
     "confidence": "high",
-    "notes": "Recommended by outreach workers for detox and rehab. Call to confirm which programs have openings.",
+    "notes": "Walk in, no appointment, at Behavioral Health Express Care for adults 18+ in a mental health crisis or needing detox or inpatient rehab: Mon-Thu 8am-6:30pm, Fri-Sat 8am-2:30pm. Call 332-243-1760 to check wait times. They evaluate you and connect you to treatment; the center has inpatient detox and rehab. Not for medical emergencies (go to an ER).",
     "name": "Mount Sinai Behavioral Health Center",
     "category": "treatment",
     "description": "Lower East Side center for mental health and substance use care, with inpatient crisis beds and intensive outpatient programs.",
@@ -2173,9 +2173,11 @@
       "detox",
       "rehab",
       "outpatient",
-      "mental health"
+      "mental health",
+      "walk-in"
     ],
-    "verified_from": "https://www.mountsinai.org/locations/behavioral-health-center"
+    "verified_from": "https://www.mountsinai.org/locations/behavioral-health-center/patients/outpatient",
+    "source_notes": "Express Care details from the center's outpatient page (Dec 2026). Earlier note: recommended by outreach workers for detox and rehab."
   },
   {
     "name": "Project Renewal Fort Washington Dental Clinic",
