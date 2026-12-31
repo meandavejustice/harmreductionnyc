@@ -18,11 +18,11 @@
       "HCV",
       "drug checking"
     ],
-    "verified_from": "https://www.boomhealth.org",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://www.boomhealth.org/contact",
+    "verified_on": "2026-12-30",
     "confidence": "high",
-    "notes": "Storefront open Mon-Fri 9am-10pm, Sat 9am-3pm. Syringe program line: 718-292-7718 ext. 6474. Free drug checking on the 1st Thursday of the month.",
-    "source_notes": "Website lists 718.295.BOOM; NYS SSP directory (July 2026) lists 718-292-7718 x6474 and the storefront hours."
+    "notes": "Open Mon-Fri 9am-6:30pm, Sat 9am-3pm; call to check later hours. Syringe exchange at the drop-in center, at 3 van stops in the South Bronx, or delivered to your home by peers. Syringe program line: 718-292-7718 ext. 6474. Free drug checking on the 1st Thursday of the month.",
+    "source_notes": "Hours from boomhealth.org/contact (Dec 2026). The NYS SSP directory (July 2026) listed storefront hours Mon-Fri 9am-10pm; kept as a call-to-check. Website lists 718.295.BOOM; NYS directory lists 718-292-7718 x6474."
   },
   {
     "name": "Bronx Móvil",
@@ -136,11 +136,11 @@
       "24/7",
       "advocacy"
     ],
-    "verified_from": "https://www.vocal-ny.org/company/",
-    "verified_on": "2026-10-07",
+    "verified_from": "https://vocal-ny.org/service/drop-in-center/",
+    "verified_on": "2026-12-27",
     "confidence": "high",
-    "notes": "Drop-in Mon-Fri 10:30am-5:30pm. The 24/7 vending machine at 2640 Pitkin Ave, Brooklyn, is out of service for now. Van in Coney Island and Brighton Beach on Thursdays. Free drug checking on Wednesdays.",
-    "source_notes": "Hours from NYS directory. NYC Health Dept listed the vending machine as temporarily out of service as of 2026-11-29."
+    "notes": "Drop-in Mon-Fri 11am-5pm, for people enrolled in VOCAL's syringe program (you can enroll there). Showers, laundry, clothing, food pantry, computers and support groups. The 24/7 vending machine at 2640 Pitkin Ave, Brooklyn, is out of service for now. Van in Coney Island and Brighton Beach on Thursdays. Free drug checking on Wednesdays.",
+    "source_notes": "Hours from NYS directory. NYC Health Dept listed the vending machine as temporarily out of service as of 2026-11-29. Drop-in hours and services from vocal-ny.org/service/drop-in-center/ (Dec 2026); earlier listing had 10:30am-5:30pm. Vending machine and van status not on VOCAL's site, carried over."
   },
   {
     "name": "Alliance for Positive Change – Lower East Side Harm Reduction Center",
@@ -185,9 +185,9 @@
       "HIV testing"
     ],
     "verified_from": "https://www.acqc.org",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-27",
     "confidence": "high",
-    "notes": "Sites at 91-30 Van Wyck Expwy (Richmond Hill-Jamaica), 62-07 Woodside Ave, and 105-20 Rockaway Beach Blvd. Syringe van at 147-23 Archer Ave, Jamaica, Mon and Thu 11am-3pm (917-670-5687). 24/7 vending machine at 1600 Central Ave, Far Rockaway. Call to confirm which site to visit.",
+    "notes": "Sites: 91-30 Van Wyck Expwy, Richmond Hill (718-896-2500); 62-07 Woodside Ave, Woodside, with a drop-in center for homeless youth (718-472-9400); 105-20 Rockaway Beach Blvd, 2nd Fl, Rockaway Park (718-868-8645). Syringe van at 147-23 Archer Ave, Jamaica, Mon and Thu 11am-3pm (917-670-5687). 24/7 vending machine at 1600 Central Ave, Far Rockaway. Call to confirm which site to visit.",
     "source_notes": "Website lists the three sites; NYS directory (July 2026) lists SSP main site as 147-23 Archer Ave with SSP phone 917-670-5687. Addresses differ between sources."
   },
   {
@@ -199,7 +199,7 @@
     "description": "Staten Island's harm reduction hub offering syringe services, naloxone, and health and recovery support, with a 24/7 recovery center.",
     "url": "https://chasiny.org",
     "phone": "718-808-1300",
-    "address": "166 Port Richmond Avenue, Staten Island, NY 10302",
+    "address": "56 Bay Street, 2nd Floor, Staten Island, NY 10301",
     "services": [
       "syringes",
       "naloxone",
@@ -209,10 +209,10 @@
       "recovery"
     ],
     "verified_from": "https://chasiny.org/locations/",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-28",
     "confidence": "high",
-    "notes": "Hub open Mon-Fri 9am-5pm. Syringe services 24/7 at the Next Step Resource & Recovery Center, 56 Bay St, 1st floor.",
-    "source_notes": "Next Step listed by NYS as a 24/7 SSP site. The 2022 NYC guide phone (718-808-1815) differs from the current main number."
+    "notes": "Harm Reduction Health Hub (2nd floor) open Mon-Fri 9am-5pm. Check in at the 1st-floor reception (Next Step Resource & Recovery Center), which is open 24/7, including for syringe services.",
+    "source_notes": "Next Step listed by NYS as a 24/7 SSP site. The 2022 NYC guide phone (718-808-1815) differs from the current main number. Hub address and hours from chasiny.org/locations/ (Dec 2026); the earlier address, 166 Port Richmond Ave, isn't on CHASI's site. Next Step is listed there as 24/7; 24/7 syringe access at 56 Bay St is from the NYS SSP directory (July 2026)."
   },
   {
     "name": "Harlem United – Syringe Services",
@@ -450,9 +450,9 @@
       "mail-based"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/naloxone.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-22",
     "confidence": "high",
-    "notes": "Contact: naloxone@health.nyc.gov"
+    "notes": "One-hour Zoom trainings run several times a month, including in Spanish; register on the city page. You can get a kit by mail after the training. Questions: naloxone@health.nyc.gov."
   },
   {
     "name": "NYS Naloxone Co-payment Assistance Program (N-CAP)",
@@ -469,10 +469,10 @@
       "pharmacy"
     ],
     "verified_from": "https://www.nyc.gov/site/doh/health/health-topics/naloxone.page",
-    "verified_on": "2026-10-07",
+    "verified_on": "2026-12-22",
     "confidence": "medium",
-    "notes": null,
-    "source_notes": "Confirmed via NYC DOHMH naloxone page; NYS N-CAP page URL returned 404 when checked."
+    "notes": "Ask your pharmacist about N-CAP when you request naloxone. You don't need a prescription: any NYS pharmacy can dispense it, and it's sold over the counter (two 4 mg doses average under $50). Some pharmacies give free kits; just walk in and ask.",
+    "source_notes": "The NYS opioid overdose page no longer mentions N-CAP; the $40 cap and pharmacy details are from the NYC naloxone page (Dec 2026)."
   },
   {
     "name": "Harm Reduction Delivered (NYS OASAS)",
@@ -1947,7 +1947,8 @@
     "verified_from": "Outreach worker feedback to outreach@dontforgetthestreets.com, Oct 2026",
     "verified_on": "2026-10-12",
     "confidence": "medium",
-    "notes": "Syringes on Tuesdays only. VOCAL-NY runs a 24/7 vending machine at the same address."
+    "notes": "Syringes on Tuesdays only. The VOCAL-NY vending machine at the same address is out of service for now.",
+    "source_notes": "Vending machine status matches the NYC Public Health Vending Machines and VOCAL-NY entries (out of service per the city list, Nov 2026)."
   },
   {
     "name": "NYC Community Syringe Redemption Program",
@@ -2161,10 +2162,10 @@
       "Manhattan"
     ],
     "phone": "332-243-1600",
-    "address": "45 Rivington Street, New York, NY",
-    "verified_on": "2026-10-12",
+    "address": "45 Rivington Street, New York, NY 10002",
+    "verified_on": "2026-12-29",
     "confidence": "high",
-    "notes": "Recommended by outreach workers for detox and rehab. Call to confirm which programs have openings.",
+    "notes": "Walk in, no appointment, at Behavioral Health Express Care for adults 18+ in a mental health crisis or needing detox or inpatient rehab: Mon-Thu 8am-6:30pm, Fri-Sat 8am-2:30pm. Call 332-243-1760 to check wait times. They evaluate you and connect you to treatment; the center has inpatient detox and rehab. Not for medical emergencies (go to an ER).",
     "name": "Mount Sinai Behavioral Health Center",
     "category": "treatment",
     "description": "Lower East Side center for mental health and substance use care, with inpatient crisis beds and intensive outpatient programs.",
@@ -2173,9 +2174,11 @@
       "detox",
       "rehab",
       "outpatient",
-      "mental health"
+      "mental health",
+      "walk-in"
     ],
-    "verified_from": "https://www.mountsinai.org/locations/behavioral-health-center"
+    "verified_from": "https://www.mountsinai.org/locations/behavioral-health-center/patients/outpatient",
+    "source_notes": "Express Care details from the center's outpatient page (Dec 2026). Earlier note: recommended by outreach workers for detox and rehab."
   },
   {
     "name": "Project Renewal Fort Washington Dental Clinic",
