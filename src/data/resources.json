@@ -1947,7 +1947,8 @@
     "verified_from": "Outreach worker feedback to outreach@dontforgetthestreets.com, Oct 2026",
     "verified_on": "2026-10-12",
     "confidence": "medium",
-    "notes": "Syringes on Tuesdays only. VOCAL-NY runs a 24/7 vending machine at the same address."
+    "notes": "Syringes on Tuesdays only. The VOCAL-NY vending machine at the same address is out of service for now.",
+    "source_notes": "Vending machine status matches the NYC Public Health Vending Machines and VOCAL-NY entries (out of service per the city list, Nov 2026)."
   },
   {
     "name": "NYC Community Syringe Redemption Program",
